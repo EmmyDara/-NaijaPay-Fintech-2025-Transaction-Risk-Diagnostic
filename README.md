@@ -1,7 +1,6 @@
 
 
-# 💳 NaijaPay Fintech: 2025 Transaction & Risk Diagnostic
-
+# 💳 Transaction Performance and Risk Analysis to uncover #40.75M in failed Payments and critical fraud risks for NaijaPay fintech (2025)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-green)
 ![PowerBI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
