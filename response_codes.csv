@@ -1,0 +1,20 @@
+﻿response_code,response_description,failure_category,is_failure,is_retryable,responsible_party
+00,Approved or completed successfully,Success,N,N,None
+05,Do not honor,Issuer/Bank decline,Y,Y,Issuer Bank
+09,Request in progress,Pending,N,N,Switch/Network
+12,Invalid transaction,Technical/Format,Y,N,Switch/Network
+14,Invalid card number,Customer-related,Y,N,Customer
+30,Format error,Technical/Format,Y,N,Merchant
+51,Insufficient funds,Customer-related,Y,Y,Customer
+55,Incorrect PIN,Customer-related,Y,Y,Customer
+57,Transaction not permitted to cardholder,Issuer/Bank decline,Y,N,Issuer Bank
+59,Suspected fraud,Fraud/Risk,Y,N,Risk/Fraud
+61,Exceeds withdrawal/transaction limit,Customer-related,Y,N,Customer
+62,Restricted card/account,Issuer/Bank decline,Y,N,Issuer Bank
+65,Exceeds transaction frequency limit,Customer-related,Y,Y,Customer
+68,Response received too late (timeout),Network/Technical,Y,Y,Switch/Network
+75,Allowable PIN tries exceeded,Customer-related,Y,N,Customer
+91,Issuer or switch inoperative,Network/Technical,Y,Y,Switch/Network
+92,Unable to route transaction,Network/Technical,Y,Y,Switch/Network
+94,Duplicate transaction,Technical/Format,Y,N,Merchant
+96,System malfunction,Network/Technical,Y,Y,Switch/Network

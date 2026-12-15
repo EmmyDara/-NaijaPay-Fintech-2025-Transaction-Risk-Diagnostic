@@ -1,0 +1,157 @@
+﻿merchant_id,merchant_name,merchant_category,mcc,state,merchant_tier,settlement_bank,onboarding_date,merchant_status
+MER-0001,QuickStop Supermart Kaduna,Groceries & Supermarkets,5411,Kaduna,Enterprise,Sterling Bank,2023-05-13,Active
+MER-0002,Homestead Grocers Ajah,Groceries & Supermarkets,5411,Lagos,SME,Zenith Bank,27/09/2021,Active
+MER-0003,Naija Value Mart Yaba,Groceries & Supermarkets,5411,Lagos,Micro,Wema Bank,2022-01-12,Active
+MER-0004,GreenLeaf Foods Surulere,Grocery & Supermarkets,5411,Lagos,Micro,Access Bank,2024-06-30,Active
+MER-0005,Homestead Grocers Ibadan,Groceries & Supermarkets,5411,Oyo,SME,Sterling Bank,2023-05-02,Active
+MER-0006,QuickStop Supermart Enugu,Groceries & Supermarkets,5411,Enugu,Micro,Providus Bank,2023-02-14,Suspended
+MER-0007,FreshBasket Surulere,Groceries & Supermarkets,5411,Lagos,Micro,UBA,2021-12-25,Active
+MER-0008,QuickStop Supermart Abeokuta,Groceries & Supermarkets,5411,Ogun,SME,Wema Bank,2023-05-11,Active
+MER-0009,MamaPut Mart Awka,Groceries & Supermarkets,5411,,Enterprise,First Bank,2020-11-14,Active
+MER-0010,Naija Value Mart Abeokuta,Groceries & Supermarkets,5411,Ogun,Micro,GTBank,2024-07-24,Active
+MER-0011,MamaPut Mart Surulere,Groceries & Supermarkets,5411,Lagos,SME,UBA,01-Aug-2021,Active
+MER-0012,Naija Value Mart Surulere,Groceries & Supermarkets,5411,Lagos,micro,Sterling Bank,2024-02-02,Active
+MER-0013,MamaPut Mart Abeokuta,Groceries & Supermarkets,5411,Ogun,SME ,Wema Bank,2024-02-12,Inactive
+MER-0014,MamaPut Mart Wuse,Groceries & Supermarkets,5411,FCT,Micro,Zenith Bank,2023-05-10,Active
+MER-0015,MamaPut Mart Enugu,Groceries & Supermarkets,5411,Enugu,Micro,Sterling Bank,2020-08-06,Active
+MER-0015,MamaPut Mart Enugu,Groceries & Supermarkets,5411,Enugu,Micro,Sterling Bank,2020-08-06,Active
+MER-0016,Mama Ngozi Kitchen Yaba,Food & Restaurants,5812,Lagos,Micro,Fidelity Bank,2021-01-18,Active
+MER-0017,Jollof Junction Yaba,Food & Restaurants,5812,Lagos,SME,Sterling Bank,28-Sep-2025,Active
+MER-0017,Jollof Junction Yaba,Food & Restaurants,5812,Lagos,SME,Sterling Bank,28-Sep-2025,Active
+MER-0018,Amala Palace GRA Port Harcourt ,Food & Restaurants,5812,,Micro,First Bank,2022-08-30,Active
+MER-0019,Suya Spot Ibadan,Food & Restaurants,5812,Oyo,Enterprise,Wema Bank,2025-01-29,Active
+MER-0020,Amala Palace Abeokuta,Food & Restaurants,5812,Ogun,Enterprise ,GTBank,2020-07-20,Active
+MER-0021,Buka Express Benin City,Food & Restaurants,5812,Edo,Micro,First Bank,09/08/2020,Active
+MER-0021,Buka Express Benin City,Food & Restaurants,5812,Edo,Micro,First Bank,09/08/2020,Active
+MER-0022,Crispy Chicken Hub Ibadan,Food & Restaurants,5812,Oyo,SME,First Bank,2021-03-21,Active
+MER-0023,Amala Palace Ilorin,Food & Restaurants,5812,Kwara,Micro,Zenith Bank,2024-11-27,Active
+MER-0024,Buka Express Ilorin,Food and Restaurants,5812,NULL,Micro,Zenith Bank,20/08/2020,Active
+MER-0025,Mama Ngozi Kitchen Abeokuta,Food & Restaurants,5812,Ogun,Micro,Access Bank,2021-11-19,Active
+MER-0026,Mama Ngozi Kitchen Ilorin,Food & Restaurants,5812,,Micro,Fidelity Bank,2024-11-28,Active
+MER-0026,Mama Ngozi Kitchen Ilorin,Food & Restaurants,5812,,Micro,Fidelity Bank,2024-11-28,Active
+MER-0027,Jollof Junction Abeokuta,Food & Restaurants,5812,Ogun,Micro,Access Bank,2020-09-25,Active
+MER-0028,Jollof Junction Victoria Island,Food & Restaurant,5812,Lagos,SME,Providus Bank,2024-02-28,Active
+MER-0029,Amala Palace Victoria Island,Food & Restaurants,5812,Lagos,SME,Zenith Bank,2024-06-12,Active
+MER-0030,Crispy Chicken Hub Jos,Food & Restaurants,5812,Plateau,Micro ,Sterling Bank,2024-11-28,Active
+MER-0031,AirLink Mobile Surulere,Telecom (Airtime & Data),4814,Lagos,Micro,Zenith Bank,30/03/2023,Suspended
+MER-0032,DataBox Victoria Island ,Telecom (Airtime & Data),4814,Lagos,Micro,Fidelity Bank,2022-08-26,Active
+MER-0033,AirLink Mobile Ajah,Telecom (Airtime & Data),4814,Lagos,SME,GTBank,2021-03-25,Suspended
+MER-0034,SwiftNet Kano,Telecom (Airtime & Data),4814,Kano,Micro,Wema Bank,2023-08-06,Active
+MER-0035,TeleXpress Yaba,Telecom (Airtime & Data),4814,Lagos,Enterprise,Providus Bank,2022-09-30,Active
+MER-0036,TeleXpress Kano ,Telecom,4814,Kano,Micro,Wema Bank,2023-06-23,Active
+MER-0037,NaijaConnect Kaduna,Telecom (Airtime & Data),4814,Kaduna,SME,Access Bank,2025-07-13,Active
+MER-0038,SwiftNet Yaba,Telecom (Airtime & Data),4814,Lagos,SME,Sterling Bank,2023-03-26,Active
+MER-0039,TeleXpress GRA Port Harcourt,Telecom (Airtime & Data),4814,Rivers,Micro,Fidelity Bank,2021-01-03,Active
+MER-0040,NaijaConnect Ilorin,Telecom (Airtime & Data),4814,Kwara,SME,UBA,2023-02-09,Active
+MER-0041,AirLink Mobile Victoria Island,Telecom (Airtime & Data),4814,Lagos,SME,Sterling Bank,2022-06-15,Active
+MER-0042,NaijaConnect Ibadan,Telecom (Airtime & Data),4814,,Micro,GTBank,2023-03-16,Active
+MER-0043,AirLink Mobile Ikeja,Telecom (Airtime & Data),4814,Lagos,SME,UBA,2023-10-09,Active
+MER-0044,MobiCharge Benin City,Telecom (Airtime & Data),4814,Edo,Micro,UBA,2022-01-19,Active
+MER-0045,TeleXpress Uyo,Telecom,4814,Akwa Ibom,Micro,UBA,2020-04-29,Active
+MER-0046,SwiftNet Jos ,Telecom (Airtime & Data),4814,Plateau,Micro,Access Bank,2020-05-31,Active
+MER-0047,DataBox GRA Port Harcourt,Telecom (Airtime & Data),4814,Rivers,Micro ,UBA,2022-04-11,Active
+MER-0048,TeleXpress Victoria Island,Telecom (Airtime & Data),4814,,SME,Access Bank,2023-05-07,Active
+MER-0049,DataBox Kaduna,Telecom (Airtime & Data),4814,Kaduna,Micro,First Bank,18-May-2020,Active
+MER-0050,MobiCharge Ajah,Telecom (Airtime & Data),4814,Lagos,Micro,Providus Bank,2020-02-26,Active
+MER-0051,TeleXpress Benin City,Telecom (Airtime & Data),4814,Edo,sme,Fidelity Bank,2021-02-07,Active
+MER-0052,EkoGrid Power Awka,Utilities & Bills,4900,Anambra,Micro,Sterling Bank,2021-10-22,Active
+MER-0053,CityLight Distribution Benin City ,Utilities & Bills,4900,Edo,SME,Providus Bank,2024-09-08,Active
+MER-0054,BrightLine Electric Lekki,Utilities & Bills,4900,Lagos,SME,Wema Bank,2020-07-07,Active
+MER-0055,SkyView TV Garki,Utilities & Bills,4900,FCT,Micro,Providus Bank,2023-08-17,Active
+MER-0056,CityLight Distribution Uyo,Utilities & Bills,4900,Akwa Ibom,Micro,Fidelity Bank,18-Oct-2022,Active
+MER-0057,EkoGrid Power Surulere,Utilities,4900,Lagos,Micro,First Bank,05-May-2023,Active
+MER-0058,EkoGrid Power Victoria Island,Utilities & Bills,4900,Lagos,Micro,UBA,2025-06-16,Active
+MER-0059,BrightLine Electric Ibadan,Utilities,4900,Oyo,Enterprise,UBA,2023-02-19,Active
+MER-0060,CityLight Distribution Ajah,Utilities & Bills,4900,Lagos,Micro,GTBank,2024-01-18,Active
+MER-0061,EkoGrid Power Ikeja,Utilities & Bills,4900,Lagos,Micro,Fidelity Bank,2022-09-05,Active
+MER-0062,PrimeCable TV Jos,Utilities & Bills,4900,Plateau,Micro ,Wema Bank,2020-04-17,Active
+MER-0063,CityLight Distribution Surulere,Utilities & Bills,4900,Lagos,Micro,Fidelity Bank,2023-04-09,Active
+MER-0064,CityLight Distribution Jos,Utilities & Bills,4900,Plateau,Micro,UBA,2021-12-25,Active
+MER-0065,BrightLine Electric Enugu,Utilities,4900,Enugu,SME,UBA,2021-10-22,Active
+MER-0066,CityLight Distribution Awka,Bills & Utilities,4900,Anambra,Enterprise,Providus Bank,2020-03-23,Active
+MER-0067,EkoGrid Power Benin City,Utilities & Bills,4900,Edo,Micro,Providus Bank,2024-08-01,Active
+MER-0068,SkyView TV Abeokuta ,Utilities & Bills,4900,Ogun,Micro,Providus Bank,2022-04-27,Active
+MER-0069,WaterWorks Utility Abeokuta,Utilities,4900,Ogun,SME,Zenith Bank,07-May-2025,Active
+MER-0070,MARKETSQUARE ONLINE ASABA,Ecommerce & Retail,5999,Delta,SME,Fidelity Bank,2022-03-04,Active
+MER-0071,Kobo Cart Benin City,E-commerce,5999,Edo,SME,Fidelity Bank,2021-03-05,Inactive
+MER-0072,Jumbo Deals Asaba,E-commerce & Retail,5999,Delta,Micro,GTBank,2023-02-25,Active
+MER-0073,TrendyBuy Abeokuta,E-commerce & Retail,5999,Ogun,Enterprise,UBA,2020-12-03,Suspended
+MER-0074,TrendyBuy Awka,E-commerce & Retail,5999,Anambra,Micro,First Bank,2023-01-25,Active
+MER-0075,Zeni Store Kaduna,E-commerce & Retail,5999,Kaduna,Enterprise,Wema Bank,2022-06-08,Active
+MER-0076,Kobo Cart Kano,E-commerce & Retail,5999,Kano,Micro,Sterling Bank,2023-03-07,Active
+MER-0077,Kobo Cart Ajah,E-commerce & Retail,5999,Lagos,Micro,Fidelity Bank,28/12/2024,Active
+MER-0078,Marketsquare Online Awka,E-commerce & Retail,5999,Anambra,SME,GTBank,2022-04-26,Active
+MER-0079,Marketsquare Online Garki,E-commerce & Retail,5999,FCT,SME,Wema Bank,2021-02-08,Active
+MER-0080,Kobo Cart Awka,E-commerce & Retail,5999,Anambra,Micro,Providus Bank,2022-01-16,Active
+MER-0081,Zeni Store Kano,E-commerce & Retail,5999,Kano,SME ,Wema Bank,2023-11-17,Active
+MER-0082,Zeni Store Yaba,Ecommerce & Retail,5999,N/A,SME,,2021-12-09,Active
+MER-0083,TrendyBuy Enugu,E-commerce & Retail,5999,Enugu,SME,Access Bank,2022-08-18,Active
+MER-0084,Marketsquare Online Victoria Island,E-commerce & Retail,5999,Lagos,Micro,Wema Bank,2025-04-23,Active
+MER-0085,Marketsquare Online Enugu,E-commerce & Retail,5999,Enugu,Micro,Fidelity Bank,2023-07-22,Suspended
+MER-0086,ShopNaija Awka,E-commerce & Retail,5999,Anambra,Micro,Sterling Bank,2023-10-19,Active
+MER-0087,Kobo Cart Asaba,E-commerce & Retail,5999,Delta,SME,UBA,2022-05-06,Active
+MER-0088,TrendyBuy Ajah ,E-commerce & Retail,5999,N/A,SME,First Bank,2020-01-29,Active
+MER-0089,Jumbo Deals Ibadan,Ecommerce & Retail,5999,Oyo,Micro,Providus Bank,12-Jun-2024,Active
+MER-0090,TrendyBuy Lekki,Ecommerce & Retail,5999,N/A,Micro,Providus Bank,2024-09-02,Active
+MER-0091,SpinMax Abeokuta,Betting & Gaming,7995,Ogun,SME,GTBank,2021-09-15,Active
+MER-0092,Kingpot Bet Enugu,Betting & Gaming,7995,,Micro,Wema Bank,14-Apr-2024,Active
+MER-0093,SureWin Sports Yaba ,Betting & Gaming,7995,Lagos,Micro,Wema Bank,2020-01-23,Active
+MER-0094,GoalZone Surulere,Betting & Gaming,7995,Lagos,Micro,Fidelity Bank,2025-09-12,Active
+MER-0095,GoalZone Lekki,Betting & Gaming,7995,Lagos,Enterprise,Zenith Bank,2022-10-22,Active
+MER-0096,GoalZone Ikeja,Betting & Gaming,7995,Lagos,Micro,GTBank,04/03/2022,Suspended
+MER-0097,GoalZone Asaba,Gaming & Betting,7995,Delta,Micro,First Bank,2024-09-16,Active
+MER-0098,SpinMax Lekki,Betting & Gaming,7995,Lagos,Micro,,21/01/2022,Active
+MER-0099,GoalZone Benin City,Betting & Gaming,7995,Edo,Micro,First Bank,27-May-2023,Inactive
+MER-0100,GoalZone Kaduna ,Betting & Gaming,7995,Kaduna,SME,UBA,2021-01-25,Active
+MER-0101,GoalZone Uyo,Betting & Gaming,7995,Akwa Ibom,Micro,Providus Bank,2024-04-28,Active
+MER-0102,Kingpot Bet Ajah,Betting & Gaming,7995,Lagos,Enterprise,Zenith Bank,2025-01-31,Active
+MER-0103,SafeTrip Cabs Ikeja,Transport & Ride-hailing,4121,Lagos,Micro,Access Bank,2025-01-16,Active
+MER-0104,TransitPay Enugu,Transport & Ride-hailing,4121,Enugu,Enterprise,Zenith Bank,2024-10-28,Active
+MER-0105,TransitPay Ajah,Transport & Ride-hailing,4121,Lagos,Enterprise,Sterling Bank,2021-06-18,Suspended
+MER-0106,SafeTrip Cabs Jos,Transport & Ride-hailing,4121,Plateau,Micro,Fidelity Bank,2023-12-21,Active
+MER-0107,RideNow Ikeja,Transport & Ride-hailing,4121,Lagos,SME,GTBank,2021-04-06,Active
+MER-0108,MoveIt Logistics Lekki,Transport & Ride-hailing,4121,Lagos,Enterprise,Fidelity Bank,25/09/2024,Active
+MER-0109,SafeTrip Cabs Ajah,Transport & Ride-hailing,4121,Lagos,Micro,Providus Bank,2024-11-10,Active
+MER-0110,SafeTrip Cabs Wuse,Transport & Ride-hailing,4121,FCT,Micro,Wema Bank,2024-03-18,Active
+MER-0111,MoveIt Logistics Abeokuta,Transport & Ride-hailing,4121,Ogun,Micro,Access Bank,2021-12-01,Active
+MER-0112,RideNow Garki,Ride Hailing,4121,FCT,micro,First Bank,2022-03-09,Active
+MER-0113,SafeTrip Cabs Uyo,Ride Hailing,4121,,Enterprise,UBA,2025-05-21,Active
+MER-0114,TransitPay Ilorin,Transport & Ride-hailing,4121,Kwara,Micro,GTBank,2021-01-18,Active
+MER-0115,Crescent College Uyo,Education & Fees,8299,,SME,UBA,2020-01-24,Active
+MER-0116,Pinnacle Varsity Kano,Education & Fees,8299,Kano,Micro,Sterling Bank,2022-03-27,Active
+MER-0117,Unity Schools Ibadan,Education & Fees,8299,N/A,sme,UBA,2020-12-02,Active
+MER-0118,Scholars Gate Surulere,Education & Fees,8299,Lagos,SME,Zenith Bank,2024-05-01,Active
+MER-0119,Scholars Gate Asaba,Education,8299,Delta,Micro,Sterling Bank,2023-05-24,Active
+MER-0120,Bright Minds Academy GRA Port Harcourt,Education & Fees,8299,,Micro,Providus Bank,2024-10-02,Active
+MER-0121,Unity Schools GRA Port Harcourt,Education & Fees,8299,Rivers,Micro,Sterling Bank,2021-06-24,Active
+MER-0122,Crescent College Awka,Education & Fees,8299,,Micro,Providus Bank,2025-04-23,Active
+MER-0123,PrimeCare Hospital Abeokuta,Health & Pharmacy,5912,,SME,Wema Bank,2021-03-27,Active
+MER-0124,LifeLine Diagnostics Ajah,Health & Pharmacy,5912,Lagos,SME ,Zenith Bank,2024-12-01,Active
+MER-0125,Carewell Clinic Kaduna,Health & Pharmacy,5912,Kaduna,Micro,First Bank,2025-01-03,Active
+MER-0126,LifeLine Diagnostics Asaba,Health & Pharmacy,5912,Delta,SME,UBA,2023-03-04,Active
+MER-0127,LifeLine Diagnostics Surulere,Health & Pharmacy,5912,Lagos,SME,Zenith Bank,2022-01-07,Active
+MER-0128,Wellness Hub Pharmacy Enugu,Health & Pharmacy,5912,Enugu,SME,Sterling Bank,2022-12-02,Active
+MER-0129,Carewell Clinic Asaba,Health & Pharmacy,5912,Delta,SME,Wema Bank,2022-04-09,Active
+MER-0129,Carewell Clinic Asaba,Health & Pharmacy,5912,Delta,SME,Wema Bank,2022-04-09,Active
+MER-0130,MedPoint Pharmacy Ajah,Health & Pharmacy,5912,Lagos,Micro,GTBank,2023-04-08,Active
+MER-0131,AirBook NG Ikeja,Travel & Hospitality,7011,Lagos,Micro ,First Bank,16/05/2024,Active
+MER-0132,PALM RESORT KADUNA,Travel & Hospitality,7011,,SME,Sterling Bank,2022-03-21,Active
+MER-0133,AirBook NG Abeokuta,Travel,7011,Ogun,Micro,Wema Bank,2023-04-12,Active
+MER-0134,Palm Resort Awka,Travel,7011,Anambra,Micro,Access Bank,2020-01-06,Active
+MER-0135,AirBook NG GRA Port Harcourt,Hospitality,7011,Rivers,SME,Fidelity Bank,2023-10-03,Active
+MER-0136,Eko Suites Wuse,Travel & Hospitality,7011,FCT,Micro,Wema Bank,2023-01-29,Active
+MER-0137,Safari Hotels Awka,Travel & Hospitality,7011,Anambra,SME,Sterling Bank,2024-05-18,Inactive
+MER-0138,SkyHigh Travels Enugu,Travel & Hospitality,7011,Enugu,SME,First Bank,2022-02-14,Active
+MER-0139,Eko Suites Asaba,Travel & Hospitality,7011,Delta,SME,Wema Bank,2020-08-15,Active
+MER-0140,FuelPoint Ikeja,Fuel & Auto,5541,Lagos,Micro,Wema Bank,2024-10-23,Active
+MER-0141,Oilway Fuel Uyo,Fuel & Auto,5541,Akwa Ibom,Micro,Sterling Bank,2025-08-03,Active
+MER-0142,Sunrise Filling Station Abeokuta,Fuel & Auto,5541,Ogun,Micro,Providus Bank,2020-02-11,Active
+MER-0143,Roadside Fuel GRA Port Harcourt,Fuel & Auto,5541,Rivers,Micro,Wema Bank,2024-06-03,Active
+MER-0144,FuelPoint Wuse,Fuel & Auto,5541,FCT,Micro,GTBank,2020-11-27,Active
+MER-0145,Sunrise Filling Station Kaduna,Fuel & Auto,5541,Kaduna,Enterprise,First Bank,2021-02-06,Active
+MER-0146,Land Registry Payments Kaduna,Government & Taxes,9311,Kaduna,Micro,First Bank,2020-08-03,Active
+MER-0147,Local Govt Levies Surulere,Government & Taxes,9311,Lagos,SME,UBA,26/10/2022,Active
+MER-0148,Land Registry Payments Yaba,Government & Taxes,9311,Lagos,Enterprise,Access Bank,2025-01-18,Active
+MER-0149,Lagos Threads Wuse ,Fashion & Beauty,5651,FCT,SME,UBA,19/01/2020,Active
+MER-0150,Luxe Salon Benin City,Fashion & Beauty,5651,Edo,SME,GTBank,2021-05-31,Active
+MER-0151,Ankara Atelier Victoria Island,Fashion & Beauty,5651,Lagos,SME,Wema Bank,2020-09-26,Suspended

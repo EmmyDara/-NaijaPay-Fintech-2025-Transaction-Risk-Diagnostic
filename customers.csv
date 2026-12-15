@@ -1,0 +1,1226 @@
+﻿customer_id,full_name,gender,age_band,state,kyc_tier,signup_date,customer_segment,account_status
+CUST-0001,Amina Abubakar,Female,55+,Lagos,Tier 1,2023-07-24,Small Business,Active
+CUST-0002,Gbenga Okafor,Male,25-34,Lagos,Tier 3,2022-07-24,Individual,Active
+CUST-0003,Sani Eze,Male,35-44,kano,Tier 3,2021-07-20,Individual,Active
+CUST-0004,Segun Bello,Male,55+,Delta,Tier 2,2025-06-12,Individual,Active
+CUST-0005,Aisha Umeh,Female,45-54,FCT,Tier 2,2023-07-04,Individual,Active
+CUST-0006,Aliyu Nwosu,Male,25-34,ONDO,Tier 2,2023-04-03,Corporate,ACTIVE
+CUST-0007,Zainab Ogunleye,Female,35-44,Osun,Tier 3,06/01/2021,Small Business,Active
+CUST-0008,Uche Ajayi,Male,25-34,OGUN,Tier 2,2021-07-24,Individual,Active
+CUST-0008,Uche Ajayi,Male,25-34,OGUN,Tier 2,2021-07-24,Individual,Active
+CUST-0009,Nkechi Danjuma,Female,25-34,Anambra,Tier 3,2024-09-08,Individual,Restricted
+CUST-0010,Aisha Ibrahim,Female,35-44,Kano State,Tier 2,2021-08-19,Corporate,Active
+CUST-0011,Chioma Ogunleye,Female,25-34,Lagos,Tier 2,2023-05-10,Individual,Active
+CUST-0012,Bukola Okafor,Female,35-44,Lagos,N/A,2022-04-06,Individual,ACTIVE
+CUST-0013,Halima Olawale,Female,35-44,Ogun,Tier 2,2021-04-09,Individual,Active
+CUST-0014,Obinna Obi,Male,25-34,Edo,Tier 2,05-Dec-2023,Individual,Active
+CUST-0015,Uche Obi,Male,35-44,Osun,Tier 2,2023-12-26,Individual,Active
+CUST-0016,Segun Ajayi,Male,25-34,Lagos,Tier 2,2023-06-18,Individual,ACTIVE
+CUST-0017,Segun Mohammed,Male,25-34,Lagos,Tier 3,2021-12-07,Individual,Active
+CUST-0018,Sani Okoro,Male,55+,LAGOS,Tier 2,2025-07-05,Small Business,Active
+CUST-0019,Halima Balogun,Female,25-34,Kaduna,Tier 2,2024-03-20,Individual,Active
+CUST-0020,Olumide Chukwu,Male,55+,Kano,Tier 3,2021-03-26,Individual,Active
+CUST-0021,Chukwudi Umeh,Male,35-44,FCT,Tier 1,2021-12-18,Individual,Active
+CUST-0022,Chinedu Chukwu,M,25-34,Oyo,Tier 2,2024-02-28,Individual,Active
+CUST-0023,Halima Afolabi,Female,18-24,LAGOS,Tier 2,2025-08-28,Individual,Active
+CUST-0023,Halima Afolabi,Female,18-24,LAGOS,Tier 2,2025-08-28,Individual,Active
+CUST-0024,Bukola Lawal,Female,18-24,Rivers,Tier 1,2021-06-09,Individual,Active
+CUST-0025,Yetunde Mohammed,Female,45-54,Lagos,Tier 2,19-Dec-2024,Small Business,Active
+CUST-0026,Yetunde Eze,Female,18-24,Osun,Tier 3,2022-05-26,Individual,Active
+CUST-0027,Emeka Chukwu,Male,35-44,Rivers,Tier 3,2024-05-31,Individual,Active
+CUST-0028,Ngozi Ajayi,Female,55+,Lagos,Tier 1,2022-06-21,Individual,ACTIVE
+CUST-0029,Temitope Chukwu,Female,18-24,Abia,Tier 1,2024-04-22,Individual,Active
+CUST-0030,Chinedu Ajayi,Male,25-34,Akwa Ibom,Tier 2,2025-01-22,Individual,Active
+CUST-0031,Femi Okoro,Male,35-44,Rivers,Tier 2,2022-08-18,Small Business,Active
+CUST-0032,Segun Nwosu,Male,18-24,Edo,Tier 2,2024-10-24,Individual,Active
+CUST-0033,Tunde Lawal,Male,35-44,Lagos,Tier 2,2025-03-02,Individual,Active
+CUST-0034,Musa Ibrahim,Male,18-24,Lagos,Tier 1,2022-10-27,Individual,Active
+CUST-0035,Bukola Mohammed,Female,25-34,Abuja,Tier 1,2022-03-08,Individual,ACTIVE
+CUST-0036,Olumide Musa,Male,35-44,FCT,Tier 2,25-Feb-2023,Individual,Active
+CUST-0037,Obinna Olawale,Male,25-34,Anambra,Tier 3,2023-01-02,Individual,Dormant
+CUST-0038,Olumide Mohammed,Male,45-54,Enugu,Tier 3,2021-08-12,Individual,Active
+CUST-0039,Ngozi Salami,Female,25-34,Kwara,Tier 1,2022-09-24,Individual,Active
+CUST-0040,Chukwudi Afolabi,Male,25-34,Kano,Tier 1,2024-12-19,Individual,Active
+CUST-0041,Ibrahim Ibrahim,Male,35-44,Rivers,Tier 2,2023-04-06,Corporate,Active
+CUST-0042,Oluwaseun Balogun,Female,35-44,OSUN,Tier 2,2023-09-21,Small Business,Active
+CUST-0043,Musa Yakubu,Male,25-34,Lagos,Tier 1,2023-11-28,Corporate,Active
+CUST-0044,Fatima Yakubu,Female,45-54,Lagos,Tier 2,2022-03-12,Individual,Active
+CUST-0045,Tunde Adeleke,Male,25-34,Lagos,Tier 3,2023-08-21,Corporate,Dormant
+CUST-0046,Oluwaseun Okoro,Female,35-44,Lagos,Tier 1,2021-12-24,Small Business,Active
+CUST-0047,Segun Nnamdi,Male,25-34,Oyo,Tier 1,2025-09-04,Individual,Active
+CUST-0048,Bola Obi,Male,45-54,Ogun,Tier 2,2024-06-08,Individual,Active
+CUST-0049,Sani Adeyemi,Male,25-34,Edo,Tier 1,2021-05-08,Individual,Active
+CUST-0050,Sani Abubakar,Male,45-54,Lagos,Tier 2,2025-08-24,Individual,Active
+CUST-0051,Damilola Okafor,Male,45-54,Edo,Tier 2,2023-01-04,Individual,Closed
+CUST-0052,Chinedu Okafor,Male,25-34,Kwara,Tier 2,24/06/2024,Corporate,Active
+CUST-0053,Musa Adeleke,Male,25-34,FCT,Tier 2,2024-11-17,Individual,Active
+CUST-0054,Amaka Umeh,Female,55+,Oyo,Tier 3,2022-07-13,Individual,Active
+CUST-0055,Aliyu Balogun,Male,45-54,Lagos,Tier 1,2023-10-13,Individual,Active
+CUST-0056,Chioma Olawale,Female,35-44,Lagos,Tier 2,2023-04-25,Individual,Active
+CUST-0057,Blessing Afolabi,Female,45-54,Anambra,Tier 2,2023-04-24,Corporate,Active
+CUST-0058,Oluwaseun Ogunleye,Female,35-44,Ondo,Tier 3,2023-04-29,Individual,Active
+CUST-0059,Yetunde Ajayi,Female,25-34,Enugu,Tier 1,2022-01-18,Individual,Active
+CUST-0060,Temitope Ibrahim,Female,25-34,rivers,Tier 1,2023-05-09,Individual,Active
+CUST-0061,Kelechi Ogunleye,male,35-44,Oyo,Tier 1,2021-03-20,Individual,Active
+CUST-0062,Emeka Okonkwo,Male,25-34,FCT,Tier 2,2023-08-11,Individual,Active
+CUST-0063,Folake Mohammed,Female,25-34,Rivers,Tier 1,2022-01-03,Individual,active
+CUST-0064,Ngozi Musa,Female,25-34,KANO,Tier 1,2023-06-18,Small Business,Restricted
+CUST-0065,Musa Nnamdi,Male,35-44,Lagos,Tier 2,2025-04-17,Individual,Active
+CUST-0066,Yetunde Abubakar,Female,35-44,Lagos,Tier 1,2022-11-20,Individual,Active
+CUST-0067,Bola Adeyemi,Male,25-34,Lagos,Tier 2,2025-10-28,Corporate,Active
+CUST-0068,Musa Balogun,Male,18-24,Osun,Tier 3,2021-01-22,Individual,Active
+CUST-0069,Segun Bello,male,25-34,Lagos,Tier 2,2022-04-15,Individual,Active
+CUST-0070,Tunde Bello,Male,,FCT,Tier 1,2023-10-08,Individual,Active
+CUST-0071,Aliyu Ogunleye,Male,25-34,Lagos,Tier 1,2021-08-18,Individual,Active
+CUST-0072,Ifeoma Chukwu,Female,35-44,Oyo,Tier 1,2023-04-22,Individual,Closed
+CUST-0073,Aisha Chukwu,Female,25-34,Lagos,Tier 1,2022-08-21,Individual,Active
+CUST-0074,Olumide Ibrahim,Male,18-24,Lagos,Tier 2,2022-08-03,Individual,Active
+CUST-0075,Emeka Ogunleye,Male,25-34,OSUN,,2022-04-18,Small Business,Active
+CUST-0076,Titilayo Nwosu,Female,25-34,Edo,Tier 2,2021-11-24,Individual,Dormant
+CUST-0077,Kelechi Olawale,Male,25-34,FCT,Tier 3,2021-12-04,Individual,Active
+CUST-0078,Bola Abubakar,Male,25-34,Abia,Tier 2,2023-11-19,Individual,Active
+CUST-0079,Halima Eze,Female,35-44,Oyo,Tier 3,2021-07-01,Individual,Active
+CUST-0080,Blessing Adeyemi,Female,25-34,Enugu,N/A,17-Nov-2023,Individual,Active
+CUST-0081,Kelechi Salami,Male,45-54,Kano,Tier 1,2023-12-12,Small Business,Active
+CUST-0082,Halima Olawale,Female,25-34,Lagos,Tier 1,2021-06-23,Individual,Active
+CUST-0083,Chinedu Okafor,Male,18-24,Lagos,,2022-02-02,Individual,Dormant
+CUST-0084,Folake Nwosu,Female,18-24,Ogun,Tier 1,2023-09-02,Individual,Active
+CUST-0085,Sani Umeh,Male,35-44,Oyo,Tier 1,2024-12-30,Individual,Active
+CUST-0086,Musa Abubakar,Male,45-54,Rivers,Tier 1,2021-02-20,Individual,Active
+CUST-0087,Obinna Balogun,Male,35-44,Lagos,Tier 2,2023-12-08,Individual,active
+CUST-0088,Ngozi Adeyemi,Female,45-54,Osun,Tier 3,2021-07-16,Individual,Active
+CUST-0089,Hauwa Nwosu,Female,25-34,Lagos,Tier 2,2022-09-13,Small Business,Dormant
+CUST-0090,Gbenga Olawale,Male,55+,Ogun,Tier 1,2021-09-14,Corporate,Dormant
+CUST-0091,Fatima Olawale,Female,35-44,Osun,Tier 2,16-May-2022,Individual,Active
+CUST-0092,Amaka Danjuma,Female,25-34,Kano,Tier 1,2024-12-15,Individual,Active
+CUST-0093,Amina Mohammed,Female,45-54,Oyo State,Tier 2,2021-12-27,Individual,Active
+CUST-0094,Damilola Abubakar,Male,25-34,Lagos,Tier 3,2022-06-16,Individual,Active
+CUST-0095,Amina Olawale,Female,25-34,Edo,Tier 1,2022-06-28,Individual,Active
+CUST-0096,Chinedu Nwosu,Male,25-34,FCT,Tier 1,18-Jan-2022,Individual,Active
+CUST-0097,Chukwudi Musa,Male,35-44,Kwara,Tier 2,2025-09-12,Individual,Active
+CUST-0098,Aisha Adeleke,Female,45-54,Oyo,Tier 3,2023-12-20,Small Business,Active
+CUST-0099,Yusuf Ajayi,Male,18-24,Delta,Tier 3,2021-02-07,Individual,Active
+CUST-0100,Temitope Eze,Female,35-44,Lagos,Tier 1,2022-12-18,Individual,Dormant
+CUST-0101,Olumide Okoro,Male,35-44,fct,Tier 2,2025-02-15,Individual,Active
+CUST-0102,Kelechi Balogun,Male,35-44,Anambra,Tier 1,2021-10-28,Individual,ACTIVE
+CUST-0103,Segun Nwosu,Male,25-34,FCT,Tier 3,19-Jul-2024,Individual,Active
+CUST-0104,Ibrahim Chukwu,Male,35-44,Lagos,Tier 2,2022-12-01,Individual,Active
+CUST-0105,Ifeanyi Umeh,Male,,Lagos,Tier 1,2021-12-26,Corporate,Active
+CUST-0106,Ngozi Olawale,Female,35-44,Lagos,Tier 2,2024-06-08,Individual,Active
+CUST-0107,Ifeanyi Obi,male,25-34,Akwa Ibom,Tier 2,2025-06-01,Corporate,Active
+CUST-0108,Obinna Obi,Male,35-44,Plateau,Tier 3,2021-12-24,Individual,Active
+CUST-0109,Zainab Yakubu,Female,18-24,FCT Abuja,Tier 2,2022-03-27,Individual,Active
+CUST-0110,Chioma Abubakar,Female,25-34,Lagos,Tier 2,2022-05-09,Individual,Active
+CUST-0111,Tunde Mohammed,Male,18-24,Kaduna,Tier 2,2024-11-14,Small Business,Active
+CUST-0112,Amaka Eze,Female,35-44,Ogun,Tier 1,2022-11-28,Individual,Active
+CUST-0113,Chukwudi Nnamdi,Male,25-34,Enugu,Tier 2,2024-05-01,Individual,Active
+CUST-0114,Chioma Mohammed,Female,35-44,FCT,Tier 2,2023-10-21,Individual,Active
+CUST-0115,Chinedu Afolabi,Male,55+,Osun,Tier 2,2024-02-15,Corporate,Active
+CUST-0116,Fatima Ogunleye,Female,35-44,Lagos,Tier 2,2022-04-27,Small Business,Closed
+CUST-0117,Olumide Okafor,Male,35-44,Lagos,Tier 1,2022-08-30,Individual,Active
+CUST-0118,Tunde Afolabi,Male,18-24,Lagos,Tier 3,04/10/2022,Individual,Restricted
+CUST-0119,Bola Nwosu,Male,55+,Lagos,Tier 3,2024-10-02,Individual,Active
+CUST-0120,Tunde Abubakar,Male,55+,Enugu,Tier 3,2021-08-10,Individual,Active
+CUST-0121,Gbenga Chukwu,Male,35-44,Kaduna,Tier 2,2023-06-06,Individual,Active
+CUST-0122,Ibrahim Chukwu,Male,25-34,Oyo,Tier 1,2023-08-23,Small Business,Active
+CUST-0123,Ngozi Eze,Female,25-34,Kano,Tier 2,2021-10-14,Individual,ACTIVE
+CUST-0124,Fatima Umeh,Female,35-44,Kaduna,Tier 1,2021-01-13,Small Business,Active
+CUST-0124,Fatima Umeh,Female,35-44,Kaduna,Tier 1,2021-01-13,Small Business,Active
+CUST-0125,Emeka Adeyemi,M,35-44,FCT,Tier 1,2024-11-11,Small Business,Active
+CUST-0126,Zainab Adeyemi,Female,25-34,Edo,Tier 1,2023-06-27,Small Business,Active
+CUST-0127,Kelechi Salami,Male,25-34,FCT,Tier 1,2022-01-23,Individual,Active
+CUST-0127,Kelechi Salami,Male,25-34,FCT,Tier 1,2022-01-23,Individual,Active
+CUST-0128,Chinedu Balogun,Male,18-24,Lagos,NULL,2023-06-01,Individual,Active
+CUST-0129,Uche Olawale,Male,35-44,Lagos,Tier 2,2022-01-29,Individual,Active
+CUST-0130,Zainab Ajayi,Female,35-44,Lagos,Tier 3,2022-09-29,Individual,Dormant
+CUST-0131,Chukwudi Salami,Male,25-34,Rivers,Tier 1,2022-07-18,Individual,Closed
+CUST-0132,Fatima Adeyemi,Female,35-44,Ogun State,Tier 1,29-Sep-2022,Individual,Active
+CUST-0133,Amina Olawale,Female,25-34,Plateau,Tier 3,2023-02-15,Individual,Active
+CUST-0134,Folake Afolabi,Female,25-34,Delta,Tier 2,2023-08-14,Individual,Active
+CUST-0135,Halima Olawale,Female,35-44,Lagos,Tier 2,2024-12-11,Individual,Active
+CUST-0136,Bukola Nnamdi,Female,,Lagos,Tier 1,2022-12-25,Individual,Active
+CUST-0137,Hauwa Chukwu,Female,25-34,Kano,Tier 3,2022-05-31,Individual,Active
+CUST-0138,Hauwa Afolabi,Female,35-44,Delta,Tier 1,2024-09-15,Individual,Active
+CUST-0139,Blessing Balogun,Female,45-54,Delta,Tier 1,2021-06-07,Individual,Active
+CUST-0140,Halima Umeh,Female,45-54,Lagos,Tier 2,2023-06-20,Individual,Active
+CUST-0141,Adebayo Ogunleye,Male,18-24,lagos,Tier 2,2022-01-15,Individual,Active
+CUST-0142,Chinedu Mohammed,Male,18-24,Lagos,Tier 2,2024-09-28,Individual,Active
+CUST-0143,Folake Mohammed,Female,25-34,FCT,Tier 2,2023-07-14,Individual,Active
+CUST-0144,Aisha Afolabi,Female,35-44,FCT,Tier 3,2022-06-21,Corporate,Active
+CUST-0145,Fatima Obi,Female,35-44,Lagos,Tier 2,2022-07-02,Small Business,Active
+CUST-0146,Temitope Nnamdi,Female,55+,Enugu,Tier 3,2024-01-11,Individual,Active
+CUST-0147,Hauwa Ajayi,Female,35-44,anambra,Tier 2,2022-08-11,Individual,Active
+CUST-0148,Amaka Afolabi,Female,45-54,Delta,Tier 3,2023-06-05,Individual,Active
+CUST-0149,Aisha Danjuma,female,18-24,Kwara,Tier 3,2021-07-20,Individual,Active
+CUST-0150,Titilayo Ajayi,Female,25-34,Lagos,Tier 2,2021-04-29,Corporate,Active
+CUST-0151,Uche Adeleke,Male,55+,Edo,Tier 2,2023-03-24,Corporate,Active
+CUST-0152,Yetunde Salami,Female,35-44,Lagos,Tier 2,2022-03-18,Small Business,Active
+CUST-0153,Ifeanyi Ibrahim,Male,35-44,Abuja,Tier 2,2022-04-14,Individual,Active
+CUST-0154,Folake Danjuma,Female,25-34,Plateau,Tier 1,12/08/2025,Individual,ACTIVE
+CUST-0155,Ibrahim Adeleke,Male,35-44,Rivers,Tier 2,2023-02-18,Individual,ACTIVE
+CUST-0156,Musa Okonkwo,Male,35-44,Enugu,Tier 1,27-Dec-2021,Individual,Dormant
+CUST-0157,Zainab Ogunleye,Female,25-34,Edo,Tier 3,2021-07-14,Individual,Active
+CUST-0158,Femi Ajayi,Male,35-44,Plateau,Tier 2,2022-08-15,Individual,Active
+CUST-0159,Amina Abubakar,Female,55+,Enugu,Tier 2,23/12/2022,Individual,Active
+CUST-0160,Sani Olawale,Male,35-44,FCT,Tier 1,2022-11-07,Individual,Active
+CUST-0161,Chukwudi Yakubu,Male,18-24,Rivers,Tier 1,27/06/2021,Small Business,Active
+CUST-0162,Nkechi Okoro,Female,25-34,Oyo,Tier 1,2022-11-17,Small Business,Active
+CUST-0163,Ibrahim Ibrahim,Male,55+,Plateau,Tier 1,2021-06-21,Individual,Active
+CUST-0164,Musa Afolabi,M,35-44,Enugu,Tier 2,2023-11-02,Individual,Active
+CUST-0165,Sani Olawale,Male,25-34,Anambra,Tier 3,2023-06-17,Individual,Active
+CUST-0166,Kelechi Danjuma,Male,18-24,Anambra,Tier 3,2021-01-06,Individual,Active
+CUST-0167,Yusuf Musa,Male,45-54,Lagos,Tier 1,2023-11-14,Small Business,Active
+CUST-0168,Hauwa Salami,Female,25-34,FCT,Tier 3,2025-11-04,Individual,Active
+CUST-0169,Bukola Umeh,Female,25-34,Ondo,Tier 2,2023-10-27,Individual,Active
+CUST-0170,Tunde Umeh,Male,,Anambra,Tier 1,2024-04-09,Individual,Active
+CUST-0171,Segun Obi,Male,25-34,Anambra,Tier 2,2021-06-16,Individual,Active
+CUST-0172,Chioma Adeyemi,Female,35-44,Kwara,Tier 1,31-Oct-2022,Individual,Active
+CUST-0173,Femi Balogun,Male,35-44,Oyo,Tier 1,2025-11-15,Individual,Active
+CUST-0174,Amaka Abubakar,Female,25-34,Lagos,Tier 1,2022-08-27,Individual,Active
+CUST-0175,Fatima Ogunleye,Female,25-34,FCT,Tier 3,02/06/2021,Individual,Active
+CUST-0176,Aliyu Salami,Male,35-44,Enugu,Tier 2,2023-07-05,Small Business,Closed
+CUST-0177,Emeka Ajayi,Male,35-44,Kwara,Tier 2,2025-07-17,Individual,Active
+CUST-0178,Ifeoma Adeleke,Female,25-34,Rivers,Tier 2,2024-12-06,Individual,Active
+CUST-0179,Folake Afolabi,Female,25-34,Kwara,Tier 2,2023-08-06,Small Business,Active
+CUST-0180,Fatima Adeyemi,Female,55+,Delta,Tier 1,2025-06-26,Individual,Active
+CUST-0181,Nkechi Olawale,female,55+,FCT,Tier 1,2023-11-27,Individual,Active
+CUST-0182,Damilola Okoro,Male,25-34,Rivers,Tier 2,2021-04-04,Small Business,Active
+CUST-0182,Damilola Okoro,Male,25-34,Rivers,Tier 2,2021-04-04,Small Business,Active
+CUST-0183,Fatima Bello,Female,35-44,Lagos,Tier 2,2021-06-30,Small Business,Active
+CUST-0184,Funke Okonkwo,F,25-34,Lagos,Tier 3,2021-10-07,Small Business,Active
+CUST-0185,Obinna Yakubu,Male,35-44,Osun,Tier 2,2021-06-29,Individual,Active
+CUST-0186,Obinna Obi,Male,25-34,Delta,Tier 2,2024-08-27,Individual,Active
+CUST-0187,Oluwaseun Afolabi,F,35-44,FCT,Tier 2,2024-12-13,Individual,Active
+CUST-0188,Chiamaka Adeleke,Female,45-54,Enugu,Tier 2,2023-01-17,Individual,Active
+CUST-0189,Folake Ajayi,Female,55+,Lagos,Tier 2,2022-08-21,Individual,Active
+CUST-0190,Ibrahim Ajayi,Male,55+,Lagos,Tier 1,2025-06-01,Individual,Active
+CUST-0191,Segun Obi,Male,25-34,Abia,Tier 3,2025-08-18,Individual,Active
+CUST-0192,Chiamaka Adeyemi,Female,35-44,edo,Tier 2,2023-09-27,Small Business,ACTIVE
+CUST-0193,Amaka Chukwu,Female,18-24,Lagos,Tier 1,2023-08-24,Individual,Restricted
+CUST-0194,Ngozi Balogun,Female,45-54,Osun,Tier 3,2022-02-05,Individual,DORMANT
+CUST-0195,Ibrahim Chukwu,Male,25-34,FCT,N/A,2025-05-11,Individual,Active
+CUST-0196,Uche Olawale,Male,35-44,KANO,Tier 1,2023-12-05,Individual,Active
+CUST-0197,Ifeoma Adeleke,Female,35-44,Delta,Tier 3,2021-09-14,Small Business,Active
+CUST-0198,Segun Okonkwo,Male,55+,rivers,Tier 1,2022-02-02,Individual,Active
+CUST-0199,Titilayo Salami,Female,55+,Oyo,Tier 2,18/10/2024,Individual,Active
+CUST-0200,Musa Eze,Male,35-44,Rivers,Tier 1,2025-03-22,Individual,Restricted
+CUST-0201,Bola Nnamdi,Male,25-34,lagos,Tier 1,2025-03-03,Individual,Active
+CUST-0202,Folake Obi,Female,25-34,Lagos,Tier 2,2023-06-10,Small Business,Active
+CUST-0203,Amaka Eze,female,18-24,Delta,Tier 2,2021-11-28,Individual,Active
+CUST-0204,Olumide Mohammed,Male,45-54,Kaduna,Tier 2,20-Nov-2024,Individual,Active
+CUST-0205,Halima Danjuma,Female,25-34,Lagos,Tier 2,2022-07-14,Individual,Active
+CUST-0206,Blessing Obi,Female,18-24,ANAMBRA,Tier 3,2023-12-05,Small Business,Active
+CUST-0207,Adebayo Ajayi,Male,25-34,FCT,Tier 2,02-Jul-2022,Individual,Active
+CUST-0208,Bola Okoro,Male,55+,Lagos,Tier 2,30-Apr-2025,Individual,Active
+CUST-0209,Titilayo Adeyemi,Female,18-24,Anambra,Tier 2,2025-10-22,Individual,Active
+CUST-0210,Ibrahim Okafor,male,35-44,FCT Abuja,Tier 2,2024-04-12,Individual,Active
+CUST-0211,Uche Afolabi,Male,25-34,Ogun,Tier 3,2025-10-13,Individual,Active
+CUST-0212,Bola Nwosu,Male,25-34,Akwa Ibom,Tier 1,2024-04-21,Small Business,Active
+CUST-0213,Chioma Mohammed,Female,45-54,Oyo,Tier 2,2022-04-07,Individual,Active
+CUST-0214,Chioma Nnamdi,Female,18-24,Lagos,Tier 2,2024-12-03,Individual,Active
+CUST-0215,Gbenga Okafor,Male,35-44,Kaduna,Tier 2,22-Sep-2024,Individual,Active
+CUST-0216,Fatima Nwosu,Female,35-44,Lagos,Tier 1,04/05/2021,Individual,ACTIVE
+CUST-0217,Blessing Okoro,Female,25-34,Ogun,Tier 2,2023-06-24,Individual,Active
+CUST-0218,Femi Ibrahim,Male,35-44,Kwara,Tier 3,2025-06-26,Individual,Active
+CUST-0219,Halima Nwosu,F,25-34,Kano,Tier 2,2021-07-05,Individual,ACTIVE
+CUST-0220,Bukola Umeh,Female,25-34,abia,Tier 1,2023-03-13,Corporate,Dormant
+CUST-0221,Sani Umeh,Male,25-34,Lagos,Tier 2,2023-04-07,Small Business,Active
+CUST-0222,Adebayo Okonkwo,Male,25-34,Rivers,Tier 2,2022-09-02,Individual,Active
+CUST-0223,Hauwa Okafor,Female,25-34,Oyo,Tier 3,16/02/2022,Small Business,Active
+CUST-0224,Obinna Adeleke,Male,25-34,Ogun,Tier 2,2025-10-10,Individual,Active
+CUST-0225,Aisha Bello,Female,55+,Lagos,Tier 2,2023-11-15,Corporate,Active
+CUST-0226,Ngozi Afolabi,Female,35-44,Akwa Ibom,Tier 2,2024-09-22,Individual,Active
+CUST-0227,Chinedu Olawale,Male,25-34,Lagos,Tier 2,2024-08-26,Individual,Active
+CUST-0228,Femi Ibrahim,Male,35-44,Ogun,Tier 2,2025-05-11,Individual,Active
+CUST-0229,Amaka Mohammed,Female,25-34,Lagos,Tier 2,2023-03-31,Individual,Active
+CUST-0230,Folake Olawale,Female,35-44,Rivers,Tier 1,2022-03-05,Individual,Active
+CUST-0231,Aisha Okoro,Female,25-34,Lagos,Tier 1,2022-12-17,Individual,Active
+CUST-0232,Titilayo Okafor,female,35-44,Osun,Tier 1,2025-01-28,Individual,Active
+CUST-0233,Segun Nwosu,Male,55+,Enugu,Tier 3,30/07/2021,Individual,Dormant
+CUST-0234,Chinedu Afolabi,Male,25-34,Ogun,Tier 2,2022-12-20,Individual,Active
+CUST-0235,Amina Lawal,Female,18-24,Anambra State,Tier 2,2025-06-25,Individual,Active
+CUST-0236,Ifeoma Ibrahim,female,25-34,Lagos,,2021-09-10,Individual,Active
+CUST-0237,Sani Eze,Male,35-44,Abia,Tier 1,19/04/2025,Individual,Active
+CUST-0238,Hauwa Lawal,Female,25-34,Abia,Tier 1,2021-08-18,Individual,Active
+CUST-0238,Hauwa Lawal,Female,25-34,Abia,Tier 1,2021-08-18,Individual,Active
+CUST-0239,Blessing Okoro,Female,35-44,Lagos State,Tier 3,2022-11-16,Individual,Active
+CUST-0240,Chioma Mohammed,Female,25-34,Delta ,Tier 3,2022-10-16,Individual,Active
+CUST-0241,Ifeoma Adeleke,Female,35-44,Akwa Ibom,Tier 2,2023-04-19,Individual,Active
+CUST-0242,Nkechi Ibrahim,Female,55+,Lagos,Tier 1,2024-07-07,Individual,Active
+CUST-0242,Nkechi Ibrahim,Female,55+,Lagos,Tier 1,2024-07-07,Individual,Active
+CUST-0243,Yetunde Mohammed,Female,45-54,Rivers,Tier 1,2021-03-18,Individual,Active
+CUST-0244,Oluwaseun Ajayi,Female,18-24,Kano,Tier 1,2025-08-15,Individual,Active
+CUST-0245,Oluwaseun Nwosu,Female,45-54,kwara,Tier 2,2021-05-19,Corporate,Active
+CUST-0246,Ngozi Okoro,Female,35-44,Lagos,Tier 2,2023-04-28,Individual,Active
+CUST-0247,Musa Chukwu,Male,25-34,Kano,Tier 2,2021-07-03,Individual,Active
+CUST-0248,Oluwaseun Adeyemi,Female,18-24,Enugu,Tier 2,2022-12-09,Individual,Active
+CUST-0249,Yetunde Nwosu,Female,18-24,Plateau,Tier 1,2023-04-15,Individual,Active
+CUST-0249,Yetunde Nwosu,Female,18-24,Plateau,Tier 1,2023-04-15,Individual,Active
+CUST-0250,Nkechi Olawale,Female,35-44,Lagos,Tier 2,2024-01-21,Individual,Active
+CUST-0251,Ifeoma Okafor,Female,35-44,Ondo,Tier 2,2024-08-13,Small Business,active
+CUST-0252,Gbenga Afolabi,Male,25-34,Lagos,Tier 3,2022-12-30,Individual,Active
+CUST-0253,Amina Nnamdi,Female,25-34,Kaduna,Tier 2,2024-06-17,Individual,Active
+CUST-0254,Chiamaka Ajayi,Female,35-44,Edo,Tier 3,2021-09-16,Individual,Active
+CUST-0255,Bukola Obi,Female,25-34,Kwara,Tier 2,2022-07-13,Individual,Active
+CUST-0256,Aisha Okafor,Female,18-24,FCT,Tier 2,2022-10-21,Individual,Active
+CUST-0257,Zainab Adeyemi,Female,35-44,Plateau,Tier 2,2021-01-11,Individual,Active
+CUST-0258,Oluwaseun Okafor,Female,25-34,Ogun,Tier 2,2022-11-27,Individual,Active
+CUST-0259,Nkechi Okonkwo,Female,45-54,Lagos,Tier 3,2024-03-19,Individual,Active
+CUST-0260,Bola Nwosu,Male,35-44,Lagos,Tier 2,2021-11-04,Individual,active
+CUST-0261,Bukola Afolabi,Female,35-44,Akwa Ibom,Tier 2,2023-09-07,Individual,Active
+CUST-0262,Chukwudi Ibrahim,Male,35-44,FCT,Tier 3,2025-06-27,Corporate,Active
+CUST-0263,Gbenga Salami,Male,18-24,Kano,Tier 1,2022-04-13,Individual,Active
+CUST-0264,Aliyu Ogunleye,Male,35-44,Akwa Ibom,Tier 2,2024-03-16,Individual,Active
+CUST-0265,Sani Ajayi,Male,35-44,Lagos,Tier 1,2021-03-29,Individual,Active
+CUST-0266,Aliyu Balogun,Male,55+,Lagos,Tier 2,2021-12-12,Individual,Active
+CUST-0267,Chukwudi Olawale,Male,55+,LAGOS,Tier 2,10-Jun-2022,Small Business,Active
+CUST-0268,Nkechi Abubakar,Female,55+,Lagos,Tier 2,2023-12-28,Individual,Active
+CUST-0269,Yetunde Abubakar,Female,25-34,Rivers,Tier 3,19/02/2022,Corporate,Active
+CUST-0270,Nkechi Adeyemi,Female,18-24,Kano,Tier 1,2021-01-07,Individual,Restricted
+CUST-0271,Ngozi Ogunleye,Female,25-34,Kaduna,Tier 1,2024-10-05,Corporate,Active
+CUST-0272,Oluwaseun Bello,Female,18-24,Anambra,Tier 2,2023-12-22,Individual,Restricted
+CUST-0273,Chukwudi Eze,Male,18-24,Lagos,Tier 3,28-Aug-2021,Individual,Dormant
+CUST-0274,Adebayo Ogunleye,Male,45-54,Ogun,Tier 3,2023-08-09,Individual,Active
+CUST-0275,Obinna Olawale,Male,55+,Delta,Tier 1,07-Aug-2021,Individual,Active
+CUST-0276,Kelechi Obi,Male,45-54,Rivers,Tier 1,11/09/2022,Individual,Dormant
+CUST-0277,Hauwa Ajayi,Female,35-44,Rivers,Tier 1,2023-11-29,Individual,ACTIVE
+CUST-0278,Femi Adeyemi,Male,,Ogun,Tier 1,2022-10-09,Individual,Active
+CUST-0279,Chiamaka Obi,Female,25-34,Lagos,Tier 3,2024-07-07,Individual,Dormant
+CUST-0280,Bola Obi,Male,25-34,Kano,Tier 2,2021-10-01,Small Business,Active
+CUST-0281,Segun Yakubu,Male,25-34,Lagos,Tier 2,2021-11-30,Small Business,Active
+CUST-0282,Ifeoma Ibrahim,Female,35-44,Akwa Ibom,Tier 1,2022-03-23,Small Business,Active
+CUST-0283,Titilayo Olawale,Female,35-44,Lagos,Tier 2,2025-11-08,Individual,Active
+CUST-0284,Bukola Salami,Female,25-34,FCT,Tier 2,2022-08-05,Small Business,Active
+CUST-0285,Musa Abubakar,M,NULL,Lagos,Tier 3,2021-02-11,Individual,Active
+CUST-0286,Folake Okafor,Female,N/A,Kano,Tier 3,2021-10-08,Small Business,Active
+CUST-0287,Aisha Nnamdi,Female,55+,Lagos,Tier 1,2024-05-02,Small Business,Active
+CUST-0288,Amina Danjuma,Female,45-54,Lagos,Tier 2,2023-06-01,Individual,Active
+CUST-0289,Aliyu Salami,Male,25-34,Edo,Tier 2,2024-07-23,Individual,Active
+CUST-0290,Damilola Eze,Male,25-34,Oyo,Tier 1,2022-01-13,Small Business,Active
+CUST-0291,Damilola Adeleke,Male,25-34,Lagos,,2024-07-23,Individual,active
+CUST-0292,Kelechi Afolabi,Male,45-54,FCT,Tier 2,2023-04-18,Individual,Active
+CUST-0293,Ibrahim Umeh,Male,25-34,Abuja,Tier 2,2022-08-26,Individual,Active
+CUST-0294,Folake Yakubu,Female,18-24,Kwara,Tier 1,2023-04-01,Individual,Active
+CUST-0295,Funke Nwosu,Female,35-44,FCT,Tier 1,2024-10-01,Individual,Active
+CUST-0296,Chinedu Ajayi,Male,35-44,Kwara,Tier 1,2021-12-05,Small Business,Restricted
+CUST-0297,Tunde Abubakar,Male,25-34,Lagos,Tier 3,2025-01-06,Individual,Active
+CUST-0298,Uche Ajayi,male,35-44,FCT,Tier 3,2022-11-29,Individual,Active
+CUST-0299,Chiamaka Musa,Female,35-44,Osun,Tier 2,2024-11-28,Individual,Active
+CUST-0300,Femi Mohammed,Male,35-44,Ogun,Tier 2,2024-08-22,Individual,Active
+CUST-0301,Nkechi Obi,Female,35-44,FCT,Tier 1,2023-06-25,Individual,Active
+CUST-0302,Titilayo Okoro,Female,45-54,Oyo,Tier 2,03/10/2024,Individual,Active
+CUST-0302,Titilayo Okoro,Female,45-54,Oyo,Tier 2,03/10/2024,Individual,Active
+CUST-0303,Funke Afolabi,Female,18-24,Kano,Tier 2,2025-09-04,Individual,Active
+CUST-0304,Amina Nnamdi,Female,25-34,Abia,Tier 2,2025-06-21,Small Business,Active
+CUST-0305,Amaka Salami,Female,25-34,Lagos,Tier 1,2022-11-05,Individual,active
+CUST-0306,Olumide Adeleke,Male,18-24,Ogun,Tier 2,2023-06-24,Individual,Active
+CUST-0307,Gbenga Okafor,Male,25-34,FCT,Tier 1,2022-06-04,Individual,Active
+CUST-0308,Olumide Lawal,Male,25-34,Kano,Tier 3,2022-01-18,Small Business,Dormant
+CUST-0309,Oluwaseun Lawal,Female,35-44,Lagos,Tier 1,2023-04-11,Individual,Active
+CUST-0310,Ifeanyi Salami,Male,35-44,Kano,Tier 2,2024-03-02,Individual,Active
+CUST-0311,Bukola Balogun,Female,25-34,FCT,Tier 2,2023-04-19,Individual,Active
+CUST-0312,Bola Okonkwo,Male,35-44,Lagos,Tier 2,2022-05-16,Small Business,Active
+CUST-0313,Ifeoma Yakubu,Female,55+,Ogun,Tier 1,2022-10-05,Individual,Active
+CUST-0314,Oluwaseun Balogun,female,25-34,Lagos,Tier 2,2023-12-26,Individual,Active
+CUST-0315,Halima Lawal,Female,45-54,Edo,Tier 1,2021-04-27,Individual,Active
+CUST-0316,Aliyu Okoro,Male,18-24,Anambra,Tier 3,2021-05-02,Individual,Active
+CUST-0317,Chiamaka Danjuma,Female,45-54,Edo,Tier 2,2022-10-28,Individual,Active
+CUST-0317,Chiamaka Danjuma,Female,45-54,Edo,Tier 2,2022-10-28,Individual,Active
+CUST-0318,Damilola Nwosu,Male,45-54,Ogun,Tier 1,2023-09-07,Individual,Active
+CUST-0319,Obinna Obi,Male,18-24,Lagos,Tier 3,2024-12-24,Individual,Active
+CUST-0320,Sani Lawal,Male,25-34,Anambra,Tier 2,2022-12-11,Individual,Active
+CUST-0321,Folake Umeh,female,35-44,Kano,Tier 1,2023-02-06,Individual,Active
+CUST-0322,Titilayo Bello,Female,45-54,Lagos,Tier 1,2024-12-20,Individual,Active
+CUST-0323,Ifeanyi Nwosu,Male,35-44,Ogun,Tier 3,2023-01-25,Individual,Active
+CUST-0324,Aisha Ibrahim,Female,45-54,Lagos,Tier 1,2024-02-16,Small Business,Active
+CUST-0325,Nkechi Afolabi,Female,35-44,Oyo ,Tier 3,2023-02-09,Individual,Active
+CUST-0326,Titilayo Ibrahim,F,18-24,Kaduna,Tier 2,2023-01-14,Individual,Active
+CUST-0327,Sani Afolabi,Male,55+,Osun,Tier 1,2022-12-15,Individual,Active
+CUST-0328,Bukola Umeh,Female,45-54,Lagos,Tier 1,2024-09-04,Individual,Active
+CUST-0329,Fatima Ajayi,Female,35-44,Lagos,Tier 2,2024-12-14,Individual,Active
+CUST-0330,Ibrahim Eze,Male,18-24,Lagos,,2023-02-21,Individual,ACTIVE
+CUST-0331,Hauwa Nnamdi,Female,25-34,Kano,Tier 1,2023-02-11,Individual,Active
+CUST-0332,Yetunde Ajayi,Female,18-24,Lagos,Tier 2,2025-08-21,Small Business,Active
+CUST-0333,Aisha Olawale,Female,35-44,Akwa Ibom,Tier 2,2023-01-27,Individual,Active
+CUST-0334,Chinedu Musa,Male,35-44,Osun,Tier 3,26/07/2022,Small Business,Active
+CUST-0335,Obinna Okafor,Male,55+,Lagos,Tier 2,2021-07-16,Individual,Active
+CUST-0336,Obinna Danjuma,Male,25-34,Lagos,Tier 1,2021-06-23,Small Business,Active
+CUST-0337,Chiamaka Ibrahim,Female,25-34,Kano,Tier 3,2021-06-21,Small Business,Active
+CUST-0338,Bola Danjuma,Male,18-24,Plateau,Tier 3,2021-10-14,Individual,Dormant
+CUST-0339,Sani Balogun,Male,55+,Lagos,Tier 2,2023-11-15,Individual,Active
+CUST-0340,Obinna Nwosu,Male,25-34,Kwara,Tier 1,2023-11-29,Small Business,Active
+CUST-0341,Ibrahim Yakubu,Male,25-34,Enugu State,Tier 2,2024-04-08,Individual,Active
+CUST-0342,Olumide Eze,Male,35-44,Edo,Tier 1,2025-08-31,Individual,Active
+CUST-0343,Ifeanyi Adeyemi,Male,35-44,Rivers,Tier 1,2021-12-16,Individual,Active
+CUST-0344,Aliyu Yakubu,Male,18-24,Enugu,Tier 1,2023-06-01,Individual,Restricted
+CUST-0345,Ifeanyi Yakubu,Male,25-34,Oyo,Tier 1,2024-03-10,Individual,Active
+CUST-0346,Titilayo Nnamdi,Female,25-34,FCT,Tier 3,2021-06-11,Individual,Active
+CUST-0346,Titilayo Nnamdi,Female,25-34,FCT,Tier 3,2021-06-11,Individual,Active
+CUST-0347,Amaka Umeh,Female,25-34,Kaduna,Tier 3,2024-04-29,Individual,Active
+CUST-0347,Amaka Umeh,Female,25-34,Kaduna,Tier 3,2024-04-29,Individual,Active
+CUST-0348,Emeka Okoro,Male,55+,Lagos,Tier 2,2024-04-28,Corporate,Active
+CUST-0349,Emeka Musa,Male,25-34,FCT,Tier 3,2021-01-27,Individual,Active
+CUST-0350,Chioma Eze,Female,25-34,Delta,Tier 2,2024-06-16,Small Business,Active
+CUST-0351,Yetunde Mohammed,Female,45-54,Lagos ,Tier 1,2021-10-01,Individual,Active
+CUST-0352,Aliyu Ajayi,Male,,Anambra,Tier 2,2021-04-16,Individual,Active
+CUST-0353,Ifeoma Salami,Female,25-34,Rivers,Tier 1,19/11/2023,Individual,Active
+CUST-0354,Musa Mohammed,Male,25-34,Akwa Ibom State,Tier 2,2025-10-08,Individual,Active
+CUST-0355,Ibrahim Nwosu,Male,25-34,Lagos,Tier 1,2025-05-26,Individual,Active
+CUST-0356,Halima Mohammed,Female,25-34,Lagos,Tier 1,15/08/2023,Individual,Active
+CUST-0357,Temitope Olawale,Female,25-34,Ondo,Tier 2,2022-12-16,Individual,Active
+CUST-0358,Fatima Adeleke,Female,25-34,Rivers,Tier 3,09/12/2023,Small Business,Dormant
+CUST-0359,Zainab Okafor,Female,25-34,Lagos,Tier 2,2023-11-06,Individual,Active
+CUST-0360,Halima Danjuma,Female,25-34,Kaduna,Tier 1,2022-08-06,Individual,Active
+CUST-0361,Olumide Abubakar,Male,NULL,Delta,Tier 2,2022-06-06,Small Business,Active
+CUST-0362,Titilayo Balogun,female,35-44,Lagos,Tier 2,25/03/2023,Individual,Active
+CUST-0363,Obinna Yakubu,Male,25-34,FCT,Tier 3,2022-08-27,Individual,Active
+CUST-0364,Aisha Ibrahim,Female,25-34,Ogun,Tier 1,2025-05-18,Individual,Active
+CUST-0365,Ifeanyi Umeh,Male,25-34,Lagos,Tier 1,2021-06-15,Individual,Active
+CUST-0366,Gbenga Lawal,Male,35-44,abia,Tier 2,2023-08-09,Individual,Active
+CUST-0367,Olumide Mohammed,Male,18-24,Kwara,Tier 2,2022-01-27,Individual,Closed
+CUST-0368,Amaka Salami,Female,25-34,Kano,Tier 1,2022-04-19,Individual,Active
+CUST-0369,Bukola Danjuma,Female,,Kano,Tier 1,2024-06-15,Individual,Active
+CUST-0370,Ngozi Okonkwo,female,18-24,Rivers,Tier 1,2025-08-24,Individual,Active
+CUST-0371,Bola Nnamdi,Male,35-44,Lagos,Tier 1,2022-10-04,Individual,Active
+CUST-0372,Aisha Afolabi,Female,18-24,Plateau,Tier 2,2022-10-08,Individual,Active
+CUST-0373,Yetunde Yakubu,Female,55+,F.C.T.,Tier 1,2023-02-28,Individual,Active
+CUST-0374,Folake Eze,Female,35-44,FCT,Tier 1,2023-01-26,Individual,Active
+CUST-0375,Tunde Olawale,Male,25-34,Lagos,Tier 2,2022-07-02,Individual,Active
+CUST-0376,Kelechi Nnamdi,M,25-34,Rivers,Tier 1,2023-05-04,Corporate,Active
+CUST-0377,Ibrahim Danjuma,Male,35-44,FCT,Tier 2,2024-11-12,Individual,Active
+CUST-0378,Yusuf Obi,Male,25-34,FCT,Tier 3,2024-05-28,Corporate,Active
+CUST-0379,Kelechi Eze,Male,NULL,Rivers State,Tier 2,2021-12-04,Individual,Active
+CUST-0380,Temitope Okoro,Female,25-34,Akwa Ibom,Tier 3,2024-03-02,Individual,Active
+CUST-0381,Ibrahim Chukwu,Male,25-34,FCT,Tier 1,2024-04-30,Individual,Active
+CUST-0382,Segun Ogunleye,Male,55+,Enugu,Tier 2,2024-07-18,Small Business,active
+CUST-0383,Aisha Olawale,Female,45-54,Edo,Tier 2,2024-06-26,Individual,Dormant
+CUST-0384,Damilola Nwosu,Male,25-34,Kano,Tier 3,2024-02-14,Small Business,Active
+CUST-0385,Chukwudi Okonkwo,Male,25-34,FCT,Tier 2,2022-12-21,Small Business,Active
+CUST-0386,Aliyu Eze,Male,35-44,Oyo,Tier 1,2023-10-08,Individual,Active
+CUST-0387,Segun Mohammed,Male,18-24,Lagos State,Tier 2,2024-09-03,Individual,Active
+CUST-0388,Segun Ajayi,Male,45-54,Oyo,Tier 1,2021-10-25,Individual,Active
+CUST-0389,Emeka Mohammed,Male,25-34,Edo,Tier 2,2022-09-23,Individual,Restricted
+CUST-0390,Aliyu Eze,Male,25-34,Lagos,Tier 1,2024-04-23,Corporate,Active
+CUST-0391,Kelechi Okafor,Male,25-34,Lagos,Tier 1,29/05/2021,Individual,active
+CUST-0392,Chinedu Okoro,Male,25-34,Kaduna,Tier 1,30/12/2024,Individual,Restricted
+CUST-0393,Tunde Abubakar,Male,25-34,Abia,Tier 3,2025-09-10,Individual,Restricted
+CUST-0394,Nkechi Afolabi,Female,45-54,Kaduna,Tier 2,2022-04-15,Individual,Active
+CUST-0395,Nkechi Umeh,Female,35-44,Lagos,Tier 1,2021-01-07,Individual,Dormant
+CUST-0396,Oluwaseun Olawale,Female,25-34,Enugu,Tier 2,2023-09-10,Individual,Dormant
+CUST-0397,Bola Eze,Male,35-44,Lagos,Tier 1,2021-12-21,Individual,Active
+CUST-0398,Obinna Okonkwo,Male,35-44,FCT,Tier 1,2025-01-18,Individual,Dormant
+CUST-0399,Adebayo Danjuma,Male,25-34,Kaduna,Tier 1,2021-03-25,Small Business,Active
+CUST-0400,Tunde Afolabi,male,25-34,FCT,Tier 1,2025-02-01,Small Business,Active
+CUST-0401,Gbenga Okoro,Male,35-44,Ogun,Tier 3,2022-07-13,Individual,Active
+CUST-0402,Aisha Bello,Female,35-44,Oyo,Tier 2,2025-10-12,Individual,Active
+CUST-0403,Funke Okafor,Female,25-34,Lagos,Tier 3,2025-01-14,Individual,Restricted
+CUST-0404,Bola Okonkwo,Male,25-34,FCT,Tier 1,2024-02-22,Individual,Active
+CUST-0405,Zainab Chukwu,Female,25-34,Lagos,Tier 2,2025-11-08,Individual,Active
+CUST-0406,Ifeoma Nnamdi,Female,25-34,Akwa Ibom,Tier 1,07-Dec-2022,Individual,Active
+CUST-0407,Bola Okafor,Male,18-24,FCT,Tier 1,2024-11-08,Individual,Active
+CUST-0408,Sani Yakubu,Male,25-34,Abia State,Tier 3,2022-02-04,Small Business,Active
+CUST-0409,Olumide Abubakar,Male,35-44,Rivers,Tier 2,2021-07-11,Individual,Dormant
+CUST-0410,Olumide Obi,Male,45-54,Lagos,Tier 2,2023-07-07,Individual,Active
+CUST-0411,Sani Yakubu,Male,25-34,Oyo,Tier 1,27/01/2023,Individual,Active
+CUST-0412,Nkechi Eze,female,55+,Rivers,Tier 2,2023-03-24,Individual,Active
+CUST-0413,Amaka Nnamdi,Female,25-34,Delta State,Tier 1,2023-11-04,Individual,Active
+CUST-0414,Bukola Umeh,Female,18-24,FCT,Tier 1,2023-06-01,Individual,Active
+CUST-0415,Kelechi Afolabi,Male,45-54,Rivers,Tier 1,2023-10-06,Individual,Active
+CUST-0416,Bukola Ajayi,Female,25-34,Lagos,Tier 3,2021-01-17,Individual,Active
+CUST-0417,Hauwa Danjuma,Female,45-54,Kano,Tier 3,2021-09-02,Individual,Active
+CUST-0418,Sani Adeyemi,Male,35-44,Kwara ,Tier 2,2021-11-11,Individual,Active
+CUST-0419,Bukola Chukwu,Female,18-24,Plateau,Tier 2,2022-12-23,Individual,active
+CUST-0420,Amina Adeyemi,Female,25-34,Lagos,Tier 1,2021-11-29,Corporate,Active
+CUST-0421,Titilayo Nnamdi,Female,35-44,Rivers,Tier 1,2025-07-20,Individual,Active
+CUST-0422,Chiamaka Danjuma,Female,35-44,Lagos,Tier 3,2025-11-15,Individual,Active
+CUST-0423,Chukwudi Abubakar,Male,45-54,Rivers,Tier 2,2023-10-11,Individual,Active
+CUST-0424,Obinna Lawal,Male,25-34,Rivers,Tier 1,2025-07-15,Individual,Active
+CUST-0425,Titilayo Lawal,Female,25-34,Oyo,Tier 2,2023-02-11,Individual,Active
+CUST-0426,Tunde Eze,Male,18-24,Lagos,Tier 2,05/07/2023,Individual,Active
+CUST-0427,Aliyu Salami,Male,35-44,Lagos,Tier 1,2021-10-12,Individual,Restricted
+CUST-0428,Chinedu Adeyemi,M,35-44,Lagos,Tier 1,2023-12-05,Individual,Active
+CUST-0429,Chiamaka Okoro,Female,25-34,Rivers,Tier 2,2023-11-07,Individual,Active
+CUST-0430,Obinna Nnamdi,Male,18-24,FCT,Tier 3,2024-11-22,Individual,Active
+CUST-0431,Funke Abubakar,Female,25-34,Rivers,Tier 2,2023-08-27,Individual,Active
+CUST-0432,Uche Abubakar,Male,25-34,Kano,Tier 2,2025-09-27,Individual,Active
+CUST-0433,Kelechi Okoro,Male,35-44,FCT,Tier 3,2024-11-19,Small Business,Dormant
+CUST-0434,Uche Nnamdi,Male,45-54,Abuja,Tier 1,2021-10-04,Individual,Active
+CUST-0435,Segun Adeyemi,Male,35-44,Ogun State,Tier 3,2021-11-08,Individual,Active
+CUST-0436,Zainab Salami,Female,35-44,Kwara,Tier 2,2022-05-04,Individual,Active
+CUST-0437,Emeka Salami,Male,25-34,Lagos,Tier 1,2025-08-02,Individual,Active
+CUST-0438,Femi Nnamdi,Male,18-24,Lagos,Tier 2,2021-08-06,Small Business,Active
+CUST-0439,Ngozi Adeyemi,F,55+,Lagos,Tier 2,2024-06-29,Small Business,Active
+CUST-0440,Funke Umeh,F,35-44,oyo,Tier 2,2021-09-23,Individual,Active
+CUST-0441,Yusuf Ogunleye,Male,45-54,oyo,Tier 3,2023-04-22,Individual,Active
+CUST-0442,Tunde Abubakar,Male,18-24,Kaduna,Tier 1,2023-08-01,Individual,ACTIVE
+CUST-0443,Halima Eze,Female,25-34,Oyo,Tier 1,2022-03-22,Individual,Active
+CUST-0444,Chinedu Yakubu,Male,25-34,Abia,Tier 2,2023-11-25,Corporate,Active
+CUST-0445,Aisha Adeleke,Female,18-24,Rivers,Tier 2,2021-04-20,Individual,Active
+CUST-0446,Sani Ajayi,M,25-34,Lagos,Tier 1,2023-01-29,Individual,Active
+CUST-0447,Bola Danjuma,Male,35-44,Lagos,Tier 1,2021-03-16,Individual,Active
+CUST-0448,Emeka Lawal,Male,35-44,Ogun,Tier 1,2022-10-04,Small Business,Active
+CUST-0449,Hauwa Balogun,Female,35-44,Edo,Tier 2,2022-05-26,Individual,Active
+CUST-0450,Obinna Balogun,Male,35-44,Anambra,Tier 3,2023-05-19,Individual,Dormant
+CUST-0451,Chinedu Ibrahim,Male,35-44,Anambra,Tier 2,2024-08-29,Individual,Active
+CUST-0452,Chioma Ibrahim,Female,25-34,Oyo State,Tier 3,2021-04-20,Individual,Active
+CUST-0453,Amaka Okoro,Female,35-44,Lagos,Tier 2,2024-06-30,Individual,Active
+CUST-0454,Zainab Adeleke,Female,35-44,Plateau,Tier 3,2022-07-05,Individual,Active
+CUST-0455,Halima Nnamdi,Female,,Ondo,Tier 3,2024-06-21,Individual,Active
+CUST-0456,Yetunde Musa,Female,35-44,Delta,Tier 2,2025-03-17,Individual,Active
+CUST-0457,Folake Yakubu,Female,25-34,Anambra,Tier 1,2024-07-15,Individual,Active
+CUST-0458,Temitope Ogunleye,Female,35-44,Akwa Ibom,Tier 2,2021-01-12,Individual,Active
+CUST-0459,Ngozi Balogun,Female,25-34,Anambra,Tier 3,2021-03-10,Individual,Active
+CUST-0460,Chioma Afolabi,Female,45-54,FCT,Tier 1,2021-11-10,Individual,Active
+CUST-0461,Ngozi Salami,female,18-24,Lagos,Tier 2,2021-10-24,Individual,Active
+CUST-0462,Yusuf Nnamdi,M,25-34,Oyo,Tier 2,2024-01-23,Individual,Active
+CUST-0463,Bukola Obi,Female,35-44,Rivers,Tier 2,2025-04-10,Individual,Active
+CUST-0464,Femi Lawal,Male,25-34,FCT,Tier 3,2024-04-26,Individual,Active
+CUST-0465,Ibrahim Obi,Male,35-44,lagos,Tier 2,03/07/2022,Individual,Active
+CUST-0466,Femi Nwosu,Male,35-44,FCT,Tier 1,2022-11-06,Small Business,Active
+CUST-0467,Kelechi Ogunleye,Male,55+,Kwara,Tier 1,2024-11-09,Individual,Active
+CUST-0468,Aliyu Umeh,Male,25-34,Lagos,Tier 3,2021-11-27,Individual,Active
+CUST-0469,Yetunde Eze,Female,55+,Lagos State,Tier 1,2024-02-08,Individual,Dormant
+CUST-0470,Chukwudi Bello,Male,25-34,Oyo,Tier 1,2025-04-24,Small Business,Active
+CUST-0471,Ibrahim Yakubu,Male,18-24,Rivers,Tier 2,2023-11-20,Individual,Active
+CUST-0472,Amaka Adeyemi,Female,35-44,FCT,Tier 1,2022-09-12,Individual,Active
+CUST-0473,Bola Adeyemi,Male,45-54,Ondo,Tier 1,2021-03-26,Individual,Active
+CUST-0474,Musa Okoro,Male,25-34,Anambra,Tier 3,05/03/2024,Small Business,Active
+CUST-0475,Ifeoma Chukwu,Female,25-34,FCT,Tier 1,2024-10-06,Individual,Active
+CUST-0476,Hauwa Mohammed,Female,35-44,FCT,Tier 1,2021-10-14,Individual,Active
+CUST-0476,Hauwa Mohammed,Female,35-44,FCT,Tier 1,2021-10-14,Individual,Active
+CUST-0477,Chioma Yakubu,Female,35-44,Lagos,Tier 1,2022-11-27,Individual,Active
+CUST-0478,Ibrahim Umeh,Male,18-24,Oyo,Tier 2,2021-07-10,Corporate,Active
+CUST-0479,Oluwaseun Olawale,Female,18-24,Oyo,Tier 2,2022-11-02,Individual,Active
+CUST-0480,Hauwa Danjuma,Female,25-34,Edo ,Tier 2,2021-10-20,Small Business,Active
+CUST-0481,Hauwa Yakubu,female,25-34,Oyo,Tier 3,2023-07-30,Small Business,Active
+CUST-0482,Titilayo Balogun,female,45-54,Abia,Tier 1,2021-11-17,Individual,Active
+CUST-0483,Femi Yakubu,Male,55+,Plateau,Tier 3,2022-03-09,Individual,Active
+CUST-0484,Ibrahim Nwosu,Male,45-54,FCT,Tier 3,2021-04-18,Individual,Active
+CUST-0485,Adebayo Umeh,Male,55+,FCT,,2022-09-22,Small Business,Active
+CUST-0486,Obinna Okafor,Male,25-34,Enugu,Tier 2,2021-12-25,Individual,Active
+CUST-0487,Blessing Chukwu,Female,18-24,Kaduna,Tier 2,05/10/2023,Individual,Active
+CUST-0488,Yetunde Ogunleye,Female,25-34,Enugu,Tier 3,2021-04-26,Individual,Active
+CUST-0489,Sani Lawal,Male,25-34,Kano,Tier 1,2023-12-10,Individual,Active
+CUST-0490,Ifeanyi Lawal,Male,18-24,FCT,Tier 1,2021-05-22,Individual,Active
+CUST-0491,Blessing Salami,Female,25-34,Ogun,Tier 3,2023-04-18,Small Business,Active
+CUST-0492,Femi Ajayi,Male,35-44,Delta,Tier 3,2022-07-18,Small Business,Active
+CUST-0493,Oluwaseun Obi,Female,18-24,Ondo,Tier 2,2022-11-13,Individual,Active
+CUST-0494,Adebayo Musa,Male,45-54,Oyo,Tier 2,2024-12-10,Individual,Active
+CUST-0494,Adebayo Musa,Male,45-54,Oyo,Tier 2,2024-12-10,Individual,Active
+CUST-0495,Ifeanyi Adeleke,Male,25-34,Rivers,Tier 2,06/02/2024,Individual,Active
+CUST-0496,Zainab Danjuma,Female,45-54,fct,Tier 1,2025-08-25,Small Business,Restricted
+CUST-0497,Sani Eze,Male,25-34,Kaduna,Tier 2,2021-01-10,Individual,Active
+CUST-0498,Kelechi Abubakar,Male,55+,akwa ibom,Tier 3,2023-11-30,Individual,Active
+CUST-0499,Oluwaseun Bello,Female,,Plateau,Tier 1,2021-09-24,Individual,Active
+CUST-0500,Olumide Yakubu,Male,25-34,lagos,Tier 3,2022-02-03,Individual,Active
+CUST-0501,Musa Bello,Male,18-24,Kano,Tier 2,2021-01-07,Individual,Active
+CUST-0502,Uche Lawal,Male,,Oyo,Tier 1,2025-04-13,Individual,Active
+CUST-0503,Funke Mohammed,Female,35-44,Kano,Tier 1,2022-04-22,Individual,Dormant
+CUST-0504,Aliyu Nnamdi,Male,,Lagos,,2022-08-11,Individual,Active
+CUST-0505,Damilola Olawale,M,18-24,Akwa Ibom,Tier 1,2022-02-05,Individual,Active
+CUST-0506,Nkechi Danjuma,Female,25-34,Lagos,Tier 2,2022-03-26,Individual,active
+CUST-0507,Yusuf Eze,Male,,Ogun,Tier 1,07/04/2021,Individual,Active
+CUST-0508,Bola Lawal,Male,55+,FCT,Tier 1,2024-11-25,Corporate,Active
+CUST-0509,Amaka Okonkwo,Female,35-44,FCT,Tier 2,2024-05-08,Individual,Active
+CUST-0510,Chiamaka Danjuma,Female,25-34,Lagos,Tier 1,2022-08-18,Individual,Active
+CUST-0511,Sani Okoro,Male,35-44,Lagos,,2023-05-21,Small Business,Dormant
+CUST-0512,Ifeanyi Olawale,Male,25-34,Oyo,Tier 2,2021-05-10,Individual,Active
+CUST-0513,Chiamaka Ibrahim,Female,45-54,Abia,Tier 1,2024-09-22,Individual,Active
+CUST-0514,Ifeoma Nnamdi,Female,18-24,Enugu,Tier 3,2024-03-09,Small Business,Active
+CUST-0515,Aisha Lawal,Female,25-34,Lagos,Tier 1,2022-12-12,Individual,Active
+CUST-0516,Blessing Okafor,Female,25-34,Lagos,Tier 2,2022-11-30,Individual,Active
+CUST-0517,Hauwa Ogunleye,Female,35-44,Anambra,Tier 1,2023-06-14,Corporate,Active
+CUST-0518,Femi Abubakar,Male,55+,Oyo,Tier 2,2024-08-19,Small Business,Active
+CUST-0519,Bukola Nnamdi,Female,25-34,FCT,Tier 1,2022-02-20,Individual,Active
+CUST-0520,Fatima Bello,Female,25-34,Kaduna,Tier 2,2025-02-25,Small Business,Active
+CUST-0521,Olumide Mohammed,Male,35-44,FCT,Tier 2,2022-11-25,Small Business,Dormant
+CUST-0522,Ngozi Eze,Female,35-44,FCT,Tier 1,2021-12-11,Individual,Active
+CUST-0523,Blessing Umeh,Female,25-34,Abia,Tier 3,2024-09-23,Individual,Active
+CUST-0524,Folake Musa,Female,25-34,Ondo,,2023-08-01,Individual,Active
+CUST-0525,Titilayo Nnamdi,Female,25-34,Rivers,Tier 1,2025-06-29,Individual,Active
+CUST-0526,Ifeoma Chukwu,Female,25-34,Enugu,Tier 3,2023-07-11,Individual,Active
+CUST-0527,Bola Ibrahim,Male,35-44,Lagos,Tier 2,2023-01-28,Individual,active
+CUST-0528,Fatima Obi,F,35-44,FCT,Tier 2,2021-10-06,Individual,Active
+CUST-0529,Blessing Chukwu,Female,18-24,Kaduna,Tier 2,2024-10-12,Individual,Active
+CUST-0530,Blessing Eze,Female,18-24,Lagos,Tier 2,2021-01-14,Individual,Active
+CUST-0531,Yusuf Lawal,Male,35-44,Kwara,Tier 1,2021-12-18,Individual,Active
+CUST-0532,Oluwaseun Olawale,Female,25-34,Lagos,Tier 2,2025-08-19,Individual,Active
+CUST-0533,Musa Umeh,Male,35-44,Kano,Tier 2,2025-07-22,Individual,Active
+CUST-0534,Obinna Eze,Male,45-54,Kano,Tier 2,2021-10-18,Small Business,Active
+CUST-0535,Musa Chukwu,Male,25-34,Oyo,Tier 1,2024-12-27,Individual,Active
+CUST-0536,Kelechi Balogun,Male,35-44,Abia,Tier 1,2024-02-19,Individual,Active
+CUST-0537,Tunde Yakubu,Male,35-44,FCT,Tier 2,2025-03-08,Individual,active
+CUST-0538,Titilayo Bello,Female,45-54,Akwa Ibom,Tier 1,2025-01-18,Individual,Active
+CUST-0539,Ngozi Nwosu,female,35-44,Rivers,Tier 2,2024-07-19,Small Business,Active
+CUST-0540,Chiamaka Umeh,Female,25-34,Ondo,Tier 2,2023-08-17,Individual,active
+CUST-0541,Oluwaseun Balogun,Female,35-44,Kaduna,Tier 1,2022-04-29,Individual,Active
+CUST-0542,Ifeanyi Chukwu,Male,35-44,Edo,Tier 2,2021-05-20,Individual,Active
+CUST-0543,Obinna Nnamdi,Male,,Kano,Tier 2,2025-03-03,Individual,Active
+CUST-0544,Gbenga Yakubu,Male,25-34,Oyo,Tier 1,2023-03-10,Small Business,Active
+CUST-0545,Ngozi Mohammed,Female,25-34,FCT,Tier 2,2024-01-20,Individual,Active
+CUST-0546,Hauwa Adeleke,Female,25-34,Lagos,Tier 2,2022-05-18,Individual,Active
+CUST-0547,Aliyu Ajayi,Male,35-44,Lagos,Tier 2,2023-12-19,Individual,Active
+CUST-0548,Olumide Ogunleye,Male,55+,Delta,Tier 2,2023-08-11,Individual,Active
+CUST-0549,Segun Abubakar,Male,25-34,Lagos,Tier 2,2021-11-08,Individual,Active
+CUST-0550,Segun Okonkwo,Male,45-54,Lagos,Tier 2,2021-10-07,Individual,Active
+CUST-0551,Chukwudi Abubakar,Male,25-34,Lagos,Tier 2,2022-05-06,Individual,Active
+CUST-0552,Chukwudi Obi,Male,18-24,Lagos,Tier 2,2024-05-30,Corporate,Active
+CUST-0553,Amina Chukwu,Female,NULL,Lagos,Tier 3,25/01/2024,Individual,Active
+CUST-0554,Hauwa Yakubu,Female,25-34,OYO,Tier 2,15/09/2025,Individual,Active
+CUST-0555,Ifeanyi Afolabi,Male,35-44,Rivers,Tier 2,2025-06-26,Individual,Active
+CUST-0556,Funke Yakubu,Female,55+,Lagos,Tier 1,22-Sep-2021,Individual,Active
+CUST-0557,Titilayo Ibrahim,Female,25-34,Kwara,Tier 1,2023-11-10,Individual,Active
+CUST-0558,Yusuf Mohammed,Male,55+,Edo,Tier 2,2023-12-23,Individual,Active
+CUST-0559,Damilola Olawale,Male,25-34,lagos,Tier 3,02-Dec-2023,Small Business,Dormant
+CUST-0560,Chukwudi Chukwu,Male,45-54,Rivers,Tier 2,2023-09-20,Individual,Active
+CUST-0561,Damilola Mohammed,male,25-34,FCT,Tier 3,2023-11-28,Individual,Dormant
+CUST-0562,Femi Olawale,Male,35-44,Oyo,Tier 1,2021-07-10,Small Business,Active
+CUST-0563,Chiamaka Abubakar,Female,18-24,Rivers,,2021-01-08,Individual,Active
+CUST-0564,Chiamaka Ibrahim,Female,25-34,Rivers,Tier 1,2022-05-12,Corporate,Active
+CUST-0565,Uche Lawal,Male,25-34,Kwara,Tier 2,2022-02-05,Individual,Dormant
+CUST-0566,Chioma Okoro,Female,25-34,Lagos,Tier 1,2025-04-19,Individual,Active
+CUST-0567,Folake Eze,female,35-44,Lagos,Tier 3,2021-03-30,Individual,active
+CUST-0568,Ibrahim Chukwu,Male,55+,Enugu,Tier 1,2023-05-24,Individual,Active
+CUST-0569,Adebayo Nnamdi,Male,25-34,ANAMBRA,Tier 2,2024-12-23,Individual,Active
+CUST-0570,Fatima Ogunleye,Female,25-34,Abia,Tier 2,2022-11-01,Individual,Active
+CUST-0571,Halima Chukwu,Female,35-44,Ogun,Tier 1,2025-09-28,Individual,Active
+CUST-0572,Hauwa Balogun,Female,25-34,Oyo,Tier 2,2024-12-13,Small Business,Active
+CUST-0573,Chinedu Nwosu,Male,45-54,Lagos,Tier 1,2024-01-06,Individual,Active
+CUST-0574,Aliyu Bello,Male,25-34,Ogun,Tier 1,2021-12-03,Individual,Active
+CUST-0575,Ifeoma Chukwu,Female,35-44,Rivers,Tier 3,2021-09-28,Individual,active
+CUST-0576,Amaka Yakubu,Female,35-44,Ogun,Tier 3,2021-06-27,Individual,Active
+CUST-0577,Oluwaseun Balogun,Female,25-34,Lagos,Tier 2,2024-11-15,Individual,Active
+CUST-0578,Bukola Danjuma,Female,25-34,Lagos,Tier 1,2025-09-29,Individual,Active
+CUST-0579,Adebayo Adeyemi,Male,25-34,Enugu,Tier 3,2023-12-26,Small Business,Active
+CUST-0580,Temitope Bello,Female,35-44,Lagos,Tier 2,2021-02-06,Individual,Active
+CUST-0581,Fatima Nnamdi,Female,45-54,Abuja,Tier 1,08/11/2024,Individual,Closed
+CUST-0582,Ifeanyi Nwosu,Male,55+,FCT,N/A,2025-08-20,Individual,Active
+CUST-0583,Folake Balogun,Female,25-34,Ogun,Tier 1,2024-11-22,Individual,Active
+CUST-0584,Musa Okafor,Male,N/A,Rivers,Tier 1,2023-06-08,Individual,Active
+CUST-0585,Ifeanyi Nwosu,Male,,Lagos,Tier 2,2021-09-04,Individual,Active
+CUST-0586,Obinna Lawal,Male,18-24,Anambra,Tier 3,2024-10-24,Individual,Active
+CUST-0587,Obinna Danjuma,Male,45-54,Ondo,Tier 2,2025-02-19,Individual,Active
+CUST-0588,Obinna Musa,Male,45-54,Kaduna,Tier 2,2021-09-30,Individual,Active
+CUST-0589,Obinna Balogun,male,25-34,FCT,Tier 1,2022-04-30,Individual,Dormant
+CUST-0590,Ibrahim Bello,Male,25-34,Oyo,Tier 1,2024-02-29,Individual,Active
+CUST-0591,Musa Adeleke,Male,45-54,Kano,Tier 1,2025-09-23,Individual,Active
+CUST-0592,Aliyu Ogunleye,Male,55+,Kano,Tier 3,2024-11-22,Individual,Active
+CUST-0593,Aisha Okonkwo,female,25-34,Akwa Ibom,Tier 1,2022-04-07,Individual,Active
+CUST-0594,Ngozi Ibrahim,Female,25-34,Ogun,Tier 1,23-Jul-2022,Individual,Active
+CUST-0595,Sani Yakubu,Male,35-44,Edo,Tier 2,2021-08-15,Individual,Active
+CUST-0596,Amina Abubakar,Female,45-54,Plateau,Tier 2,2023-08-01,Small Business,Active
+CUST-0597,Amina Musa,Female,18-24,Rivers,Tier 1,2024-09-22,Small Business,Active
+CUST-0598,Femi Okonkwo,Male,25-34,Lagos,Tier 2,13-Feb-2023,Individual,Dormant
+CUST-0599,Chiamaka Ajayi,Female,45-54,Plateau,Tier 2,2025-07-02,Individual,Active
+CUST-0600,Temitope Okafor,Female,35-44,Lagos,Tier 3,25/09/2025,Individual,Active
+CUST-0601,Olumide Okoro,Male,25-34,Akwa Ibom,Tier 2,2023-08-04,Small Business,Active
+CUST-0602,Ifeoma Nnamdi,Female,45-54,Kano,Tier 1,2025-07-01,Individual,ACTIVE
+CUST-0603,Musa Okafor,Male,18-24,FCT,Tier 2,21-Jan-2023,Individual,Dormant
+CUST-0604,Aliyu Ibrahim,Male,25-34,Abia ,Tier 3,2023-08-03,Small Business,Active
+CUST-0605,Ngozi Nwosu,Female,35-44,Ondo,Tier 3,2025-03-12,Individual,Dormant
+CUST-0606,Olumide Umeh,Male,25-34,Ondo,Tier 1,24/02/2025,Individual,Active
+CUST-0607,Ngozi Lawal,Female,25-34,Lagos,Tier 1,2025-03-27,Corporate,Active
+CUST-0608,Olumide Bello,Male,35-44,Kano,Tier 3,2024-06-05,Small Business,Active
+CUST-0609,Obinna Eze,Male,35-44,Lagos,Tier 2,2022-04-24,Individual,Active
+CUST-0610,Femi Abubakar,Male,25-34,Lagos,Tier 2,2023-09-30,Individual,Active
+CUST-0611,Zainab Olawale,Female,,Lagos,Tier 1,2025-01-08,Individual,Active
+CUST-0612,Temitope Lawal,Female,,Anambra,Tier 1,2021-02-06,Individual,Active
+CUST-0613,Emeka Yakubu,Male,25-34,Anambra,Tier 2,2024-02-16,Individual,Active
+CUST-0614,Aisha Chukwu,Female,35-44,Osun ,Tier 3,2024-06-11,Individual,Active
+CUST-0615,Ibrahim Nwosu,Male,55+,rivers,Tier 1,2024-07-28,Individual,Active
+CUST-0616,Halima Balogun,Female,25-34,Lagos,Tier 3,2021-07-06,Individual,Active
+CUST-0617,Yusuf Nnamdi,male,25-34,Edo,Tier 3,2023-10-05,Individual,Active
+CUST-0618,Amaka Abubakar,Female,25-34,Anambra,Tier 2,2023-04-16,Individual,Active
+CUST-0619,Gbenga Ibrahim,Male,35-44,Edo,Tier 1,2025-06-23,Individual,Active
+CUST-0620,Chiamaka Olawale,Female,35-44,Lagos,Tier 3,2021-10-08,Small Business,Active
+CUST-0621,Nkechi Nnamdi,Female,35-44,Kaduna,Tier 3,2025-04-21,Individual,Active
+CUST-0622,Kelechi Obi,Male,25-34,LAGOS,Tier 1,2025-08-24,Individual,Active
+CUST-0623,Ifeanyi Chukwu,Male,25-34,Anambra,Tier 1,2025-09-18,Individual,Active
+CUST-0624,Folake Afolabi,Female,45-54,Delta,Tier 2,2022-01-10,Individual,Active
+CUST-0625,Uche Ajayi,Male,25-34,Ondo,Tier 3,2021-11-09,Individual,Active
+CUST-0626,Chinedu Adeyemi,Male,25-34,Lagos,Tier 2,2024-09-03,Individual,Active
+CUST-0627,Yusuf Yakubu,Male,25-34,Kano,Tier 1,08/05/2025,Individual,Active
+CUST-0628,Damilola Eze,male,25-34,Rivers,Tier 1,2023-04-04,Individual,ACTIVE
+CUST-0629,Femi Adeyemi,Male,35-44,Kaduna,Tier 2,2022-09-11,Individual,active
+CUST-0630,Chukwudi Balogun,Male,35-44,FCT,Tier 2,2022-03-14,Small Business,Active
+CUST-0631,Oluwaseun Ogunleye,Female,35-44,Lagos,Tier 2,2023-06-12,Individual,Active
+CUST-0632,Funke Eze,female,45-54,Enugu,Tier 3,2022-12-03,Individual,Active
+CUST-0633,Chiamaka Okafor,Female,55+,Plateau,Tier 2,2023-11-14,Small Business,Active
+CUST-0634,Segun Ogunleye,Male,25-34,Akwa Ibom,Tier 1,2022-07-28,Individual,Active
+CUST-0635,Bukola Adeleke,Female,25-34,Lagos,Tier 1,2023-01-02,Corporate,Restricted
+CUST-0636,Chinedu Nnamdi,Male,55+,Enugu,Tier 1,2021-12-16,Individual,Active
+CUST-0637,Oluwaseun Musa,Female,,Anambra,Tier 1,2021-05-01,Individual,Active
+CUST-0638,Chioma Balogun,Female,25-34,Enugu,Tier 2,2021-01-24,Small Business,Active
+CUST-0639,Olumide Umeh,Male,18-24,PLATEAU,Tier 1,2025-03-30,Individual,Active
+CUST-0640,Uche Okafor,Male,18-24,FCT,Tier 1,2021-07-02,Individual,Active
+CUST-0641,Chioma Okoro,Female,55+,Lagos State,Tier 2,2022-06-21,Individual,Active
+CUST-0642,Ngozi Ibrahim,Female,18-24,Anambra,,2021-11-17,Individual,Active
+CUST-0643,Chioma Balogun,Female,35-44,Abia,Tier 2,2025-02-19,Small Business,Active
+CUST-0644,Chukwudi Danjuma,Male,18-24,Ondo,Tier 1,30-May-2021,Individual,Closed
+CUST-0645,Ifeanyi Eze,Male,18-24,Delta,Tier 1,2025-03-02,Small Business,Active
+CUST-0646,Yusuf Danjuma,Male,45-54,FCT,Tier 3,2024-04-19,Individual,Active
+CUST-0647,Blessing Afolabi,Female,18-24,Kwara,Tier 2,2023-01-09,Individual,Active
+CUST-0648,Sani Okoro,Male,25-34,Lagos,Tier 1,2021-03-04,Individual,Active
+CUST-0649,Bola Mohammed,Male,35-44,Lagos,Tier 2,2021-03-19,Small Business,Dormant
+CUST-0650,Titilayo Nnamdi,Female,45-54,Delta,Tier 1,2021-01-14,Small Business,Active
+CUST-0651,Yetunde Danjuma,F,25-34,Ogun,Tier 2,22-May-2022,Individual,Active
+CUST-0652,Folake Ajayi,Female,35-44,Kano,Tier 2,2021-08-07,Small Business,Active
+CUST-0653,Olumide Abubakar,Male,35-44,kano,Tier 1,2021-11-22,Individual,Active
+CUST-0654,Chiamaka Afolabi,Female,55+,Kaduna,Tier 2,2024-01-12,Individual,Active
+CUST-0655,Fatima Okafor,Female,25-34,Lagos,Tier 2,2022-07-10,Small Business,Active
+CUST-0656,Chinedu Nwosu,Male,25-34,Kano,Tier 2,2022-10-12,Individual,Active
+CUST-0657,Temitope Mohammed,female,35-44,FCT,Tier 3,2021-09-20,Small Business,Active
+CUST-0658,Femi Mohammed,Male,45-54,Anambra,Tier 1,2022-01-15,Individual,Active
+CUST-0659,Damilola Ajayi,Male,25-34,Lagos,Tier 2,2021-06-10,Individual,ACTIVE
+CUST-0660,Chukwudi Danjuma,Male,25-34,Edo,Tier 3,2021-06-07,Individual,Active
+CUST-0661,Obinna Balogun,Male,25-34,Lagos,Tier 1,2021-12-24,Individual,Active
+CUST-0662,Chukwudi Balogun,Male,45-54,Lagos,Tier 2,2025-05-23,Individual,Active
+CUST-0663,Ibrahim Yakubu,Male,35-44,edo,Tier 2,2021-06-14,Individual,Active
+CUST-0664,Ifeoma Ajayi,Female,35-44,Kaduna,Tier 2,2025-11-19,Small Business,Active
+CUST-0665,Folake Mohammed,Female,45-54,Rivers,Tier 2,2022-02-04,Individual,Active
+CUST-0666,Chiamaka Chukwu,Female,55+,Lagos,Tier 1,2021-02-11,Individual,Active
+CUST-0667,Aliyu Yakubu,Male,35-44,Enugu,Tier 1,16-Oct-2025,Individual,Active
+CUST-0668,Ngozi Yakubu,Female,45-54,Lagos,Tier 1,2021-10-01,Individual,Active
+CUST-0669,Titilayo Lawal,Female,55+,Rivers,Tier 2,2025-06-09,Individual,Active
+CUST-0670,Uche Yakubu,Male,25-34,Lagos,Tier 1,2022-02-18,Individual,Active
+CUST-0671,Musa Umeh,Male,18-24,Oyo ,Tier 3,18/01/2024,Individual,Active
+CUST-0672,Funke Mohammed,Female,35-44,Lagos,Tier 1,2021-07-22,Individual,Active
+CUST-0673,Nkechi Umeh,Female,25-34,Lagos,Tier 1,2025-08-04,Corporate,Dormant
+CUST-0674,Bukola Yakubu,Female,35-44,Delta,,2023-01-29,Individual,ACTIVE
+CUST-0675,Yusuf Chukwu,Male,25-34,lagos,Tier 1,2022-04-04,Individual,Active
+CUST-0676,Halima Mohammed,Female,25-34,Lagos,Tier 2,26/04/2021,Individual,Active
+CUST-0677,Temitope Olawale,Female,18-24,Enugu,,2023-02-19,Individual,Active
+CUST-0678,Fatima Chukwu,Female,35-44,Lagos,Tier 1,2024-10-28,Individual,Closed
+CUST-0679,Ngozi Okonkwo,Female,55+,Ogun,Tier 2,2022-05-01,Individual,Active
+CUST-0680,Amina Adeyemi,F,35-44,FCT,Tier 1,2024-06-08,Individual,Closed
+CUST-0681,Temitope Balogun,Female,35-44,Enugu,Tier 3,01-Apr-2023,Individual,Active
+CUST-0682,Chiamaka Nwosu,Female,55+,Edo,Tier 2,2024-07-14,Individual,Dormant
+CUST-0683,Fatima Okoro,Female,25-34,Rivers ,Tier 1,2025-08-01,Individual,Active
+CUST-0684,Damilola Olawale,M,25-34,Delta,Tier 1,2025-10-05,Individual,Dormant
+CUST-0685,Segun Chukwu,Male,,Lagos,,2025-03-07,Individual,Active
+CUST-0686,Temitope Ogunleye,Female,35-44,Akwa Ibom ,Tier 1,2021-11-12,Small Business,Active
+CUST-0687,Temitope Bello,Female,55+,lagos,Tier 1,2021-08-12,Corporate,Active
+CUST-0688,Ngozi Yakubu,Female,18-24,FCT,Tier 2,2022-12-20,Individual,Active
+CUST-0689,Adebayo Umeh,Male,45-54,Edo,Tier 2,2023-07-22,Individual,Active
+CUST-0690,Nkechi Danjuma,Female,25-34,Lagos ,Tier 2,2025-09-17,Individual,Active
+CUST-0691,Temitope Danjuma,Female,18-24,Rivers,Tier 3,2022-07-01,Individual,Active
+CUST-0692,Amina Eze,Female,55+,Ogun,Tier 1,2024-01-10,Individual,Active
+CUST-0693,Aisha Lawal,Female,35-44,Kaduna State,Tier 2,2025-08-29,Individual,Active
+CUST-0694,Emeka Balogun,Male,55+,FCT,Tier 2,27-Oct-2025,Individual,active
+CUST-0695,Sani Eze,Male,55+,Lagos,Tier 2,2021-02-05,Individual,Active
+CUST-0696,Blessing Adeyemi,Female,18-24,Rivers,Tier 2,2025-03-18,Individual,Dormant
+CUST-0697,Aliyu Eze,Male,18-24,Ogun,Tier 2,2024-05-19,Individual,Active
+CUST-0698,Zainab Okoro,Female,25-34,Kaduna,Tier 3,2024-03-26,Individual,Dormant
+CUST-0699,Hauwa Nwosu,Female,25-34,FCT,Tier 1,2022-08-18,Individual,Active
+CUST-0700,Damilola Ogunleye,Male,35-44,Lagos,Tier 1,2023-07-01,Individual,Active
+CUST-0701,Chiamaka Okonkwo,Female,45-54,Enugu,Tier 1,2024-08-07,Individual,Active
+CUST-0702,Gbenga Musa,Male,35-44,Lagos,Tier 3,2025-04-19,Individual,Active
+CUST-0703,Adebayo Balogun,Male,25-34,Oyo,Tier 2,2024-04-21,Individual,Active
+CUST-0704,Adebayo Ogunleye,Male,18-24,FCT,Tier 2,2025-03-07,Small Business,Active
+CUST-0705,Folake Afolabi,Female,25-34,Edo,Tier 2,2023-03-06,Small Business,Active
+CUST-0706,Blessing Chukwu,Female,25-34,Lagos,Tier 1,2024-10-19,Individual,Active
+CUST-0706,Blessing Chukwu,Female,25-34,Lagos,Tier 1,2024-10-19,Individual,Active
+CUST-0707,Fatima Eze,Female,25-34,Edo,Tier 1,2024-02-19,Individual,Active
+CUST-0708,Segun Okafor,Male,55+,Kano,Tier 1,2024-11-26,Small Business,Active
+CUST-0709,Aliyu Afolabi,Male,45-54,Lagos State,Tier 2,16-Nov-2024,Individual,Restricted
+CUST-0710,Ngozi Olawale,Female,45-54,Plateau,Tier 1,2022-05-29,Small Business,active
+CUST-0711,Kelechi Balogun,Male,35-44,Lagos,,2021-09-08,Individual,Active
+CUST-0712,Adebayo Danjuma,Male,35-44,Lagos,Tier 1,18-Aug-2023,Small Business,Active
+CUST-0713,Gbenga Bello,Male,55+,Lagos,Tier 2,2025-06-11,Individual,Active
+CUST-0714,Aliyu Ajayi,Male,25-34,Lagos,Tier 2,2022-04-30,Individual,Active
+CUST-0715,Blessing Lawal,Female,45-54,Kaduna State,Tier 2,2022-03-18,Individual,Active
+CUST-0716,Damilola Danjuma,Male,25-34,Edo,Tier 2,11-Sep-2024,Small Business,Active
+CUST-0717,Segun Chukwu,Male,18-24,Osun,Tier 1,2021-07-02,Small Business,Active
+CUST-0718,Adebayo Ajayi,Male,25-34,Lagos,Tier 1,2024-08-15,Individual,Active
+CUST-0719,Amina Abubakar,Female,25-34,Kwara,Tier 2,2024-07-11,Individual,Active
+CUST-0720,Temitope Ogunleye,Female,25-34,Akwa Ibom,Tier 1,2023-06-12,Corporate,Restricted
+CUST-0721,Sani Afolabi,Male,25-34,Akwa Ibom,Tier 1,2024-11-14,Individual,RESTRICTED
+CUST-0722,Olumide Chukwu,Male,18-24,Delta,Tier 2,21/04/2023,Corporate,active
+CUST-0723,Bola Obi,Male,55+,Lagos,Tier 1,2021-04-26,Individual,Active
+CUST-0724,Gbenga Bello,Male,35-44,Oyo,Tier 1,2023-03-06,Individual,Active
+CUST-0725,Chiamaka Okoro,Female,25-34,DELTA,Tier 1,14-Jul-2022,Individual,Active
+CUST-0726,Sani Ajayi,Male,45-54,Kwara,Tier 3,2023-08-25,Individual,Active
+CUST-0727,Uche Danjuma,Male,25-34,Kano,Tier 1,2022-04-05,Individual,Active
+CUST-0728,Amaka Adeyemi,Female,35-44,Anambra State,Tier 2,2021-06-02,Individual,Active
+CUST-0729,Oluwaseun Okoro,Female,25-34,Kano,Tier 3,2023-07-26,Individual,Active
+CUST-0730,Chioma Mohammed,Female,,Lagos,Tier 1,2024-08-14,Individual,Restricted
+CUST-0731,Musa Eze,Male,25-34,Edo,Tier 2,2024-01-16,Individual,Active
+CUST-0732,Nkechi Ogunleye,Female,18-24,Osun,Tier 2,2022-10-08,Small Business,Dormant
+CUST-0733,Tunde Okafor,Male,25-34,Lagos,Tier 2,25/12/2024,Small Business,Active
+CUST-0734,Femi Afolabi,Male,25-34,Lagos,Tier 2,2022-11-03,Individual,Active
+CUST-0735,Fatima Chukwu,Female,35-44,Lagos,Tier 1,2023-08-09,Small Business,Active
+CUST-0736,Temitope Ibrahim,Female,25-34,Ogun,Tier 1,2024-12-22,Small Business,Active
+CUST-0737,Halima Ibrahim,Female,25-34,Lagos,Tier 1,2025-07-11,Individual,Active
+CUST-0738,Segun Danjuma,Male,25-34,LAGOS,Tier 2,2021-09-29,Individual,Active
+CUST-0739,Adebayo Okonkwo,Male,18-24,Lagos,Tier 3,2024-07-31,Individual,Active
+CUST-0740,Chioma Salami,Female,18-24,Lagos,Tier 1,2024-02-26,Individual,Active
+CUST-0741,Sani Abubakar,Male,55+,Lagos,Tier 1,2023-02-16,Small Business,Active
+CUST-0742,Titilayo Ogunleye,Female,25-34,Lagos,Tier 1,2024-03-07,Small Business,Active
+CUST-0743,Damilola Ogunleye,Male,45-54,FCT,Tier 2,2024-01-20,Individual,Active
+CUST-0744,Ifeoma Abubakar,Female,25-34,ONDO,Tier 1,2022-08-16,Individual,Active
+CUST-0745,Olumide Musa,Male,35-44,LAGOS,Tier 1,2022-08-07,Individual,Active
+CUST-0746,Ngozi Okonkwo,Female,35-44,Delta,Tier 1,2024-10-04,Small Business,Active
+CUST-0747,Bukola Danjuma,Female,45-54,Lagos,Tier 2,2021-06-19,Individual,Active
+CUST-0748,Adebayo Nwosu,Male,18-24,Rivers,Tier 2,2022-07-27,Corporate,Dormant
+CUST-0749,Zainab Yakubu,Female,,Lagos,Tier 3,2024-02-23,Individual,Active
+CUST-0750,Chinedu Umeh,Male,35-44,fct,Tier 3,2022-05-29,Small Business,Active
+CUST-0751,Folake Ogunleye,Female,55+,Rivers,Tier 1,2022-09-16,Individual,Active
+CUST-0752,Tunde Chukwu,Male,,FCT,Tier 1,2022-01-28,Individual,Active
+CUST-0753,Blessing Adeleke,Female,25-34,Lagos,Tier 2,2021-01-23,Individual,Active
+CUST-0754,Yusuf Okafor,Male,35-44,Lagos,Tier 2,2023-02-25,Individual,active
+CUST-0755,Chiamaka Balogun,Female,35-44,Rivers,Tier 3,2023-01-27,Small Business,Active
+CUST-0756,Musa Abubakar,Male,25-34,Kano,Tier 2,2022-10-07,Individual,Active
+CUST-0757,Uche Bello,Male,25-34,Anambra,Tier 3,2022-02-11,Individual,Active
+CUST-0758,Olumide Okafor,Male,35-44,Oyo,Tier 2,2022-12-28,Individual,Active
+CUST-0759,Halima Eze,Female,25-34,Lagos,Tier 1,17/01/2022,Individual,Active
+CUST-0760,Chukwudi Okafor,Male,35-44,Enugu,Tier 3,2021-12-09,Individual,Active
+CUST-0761,Funke Okafor,Female,25-34,FCT,Tier 3,25/09/2023,Small Business,Active
+CUST-0762,Chukwudi Nnamdi,Male,25-34,ogun,Tier 1,2021-02-07,Individual,Closed
+CUST-0763,Obinna Okafor,Male,25-34,Kano,Tier 2,2024-10-12,Individual,Active
+CUST-0764,Bukola Okafor,Female,18-24,Lagos,Tier 1,2022-10-27,Corporate,Active
+CUST-0765,Ifeanyi Afolabi,Male,45-54,Akwa Ibom,Tier 2,2022-05-12,Individual,Active
+CUST-0766,Ifeanyi Danjuma,Male,18-24,Rivers,,2024-05-22,Individual,Dormant
+CUST-0767,Yusuf Eze,male,18-24,Lagos,Tier 1,2022-06-18,Small Business,Active
+CUST-0768,Hauwa Salami,Female,25-34,Ogun,Tier 2,2022-12-19,Small Business,Active
+CUST-0769,Femi Okafor,Male,45-54,Akwa Ibom,Tier 2,2024-04-16,Individual,Active
+CUST-0770,Titilayo Adeleke,Female,18-24,Kwara,Tier 1,2024-12-22,Individual,Active
+CUST-0771,Obinna Lawal,Male,25-34,rivers,Tier 2,2023-05-11,Individual,Active
+CUST-0772,Ngozi Obi,Female,25-34,Akwa Ibom,Tier 1,2024-07-19,Small Business,Closed
+CUST-0773,Musa Nnamdi,Male,45-54,oyo,Tier 3,2024-07-25,Small Business,Active
+CUST-0774,Musa Olawale,Male,55+,Rivers,,2021-07-27,Individual,Active
+CUST-0775,Amina Umeh,female,NULL,Delta,Tier 2,2021-09-01,Individual,Active
+CUST-0776,Blessing Ibrahim,Female,35-44,Kaduna,Tier 1,2025-10-28,Individual,Active
+CUST-0777,Gbenga Afolabi,Male,35-44,LAGOS,Tier 2,2024-04-16,Individual,Active
+CUST-0778,Blessing Nwosu,Female,25-34,Rivers,Tier 2,2023-10-02,Individual,Active
+CUST-0779,Bola Eze,Male,45-54,Lagos,Tier 1,29/01/2024,Individual,Active
+CUST-0780,Zainab Okonkwo,Female,25-34,Delta,Tier 1,2023-07-21,Individual,Active
+CUST-0781,Ifeanyi Nnamdi,Male,25-34,Oyo,Tier 1,03/10/2023,Individual,Active
+CUST-0782,Femi Yakubu,Male,35-44,FCT,Tier 3,2023-01-10,Individual,Active
+CUST-0783,Hauwa Yakubu,Female,45-54,Oyo,Tier 1,2025-08-22,Individual,Active
+CUST-0784,Chiamaka Mohammed,Female,N/A,Akwa Ibom,Tier 1,2022-03-15,Individual,Active
+CUST-0785,Uche Nnamdi,Male,45-54,Kano,Tier 1,2023-09-29,Individual,Dormant
+CUST-0786,Obinna Yakubu,Male,NULL,Kano,Tier 2,26-Sep-2022,Corporate,Active
+CUST-0787,Tunde Adeleke,Male,25-34,Lagos,Tier 2,2023-04-22,Individual,Active
+CUST-0788,Kelechi Salami,Male,45-54,FCT,Tier 3,2021-09-08,Small Business,Active
+CUST-0789,Obinna Nnamdi,Male,35-44,Anambra,Tier 2,2023-05-17,Individual,Restricted
+CUST-0790,Nkechi Olawale,Female,25-34,LAGOS,,2023-08-29,Individual,Active
+CUST-0791,Chukwudi Nwosu,Male,25-34,Enugu,Tier 2,16-Aug-2021,Individual,Active
+CUST-0792,Bukola Nwosu,Female,,Kano,Tier 1,2024-04-27,Individual,Active
+CUST-0793,Adebayo Abubakar,Male,25-34,Ogun,Tier 2,2022-01-16,Individual,Active
+CUST-0794,Yetunde Chukwu,Female,,Lagos,Tier 2,31/12/2022,Individual,Active
+CUST-0794,Yetunde Chukwu,Female,,Lagos,Tier 2,31/12/2022,Individual,Active
+CUST-0795,Nkechi Eze,Female,25-34,Kano State,Tier 3,2022-02-04,Individual,Dormant
+CUST-0796,Chukwudi Musa,Male,35-44,Kano,Tier 2,09/01/2024,Individual,Active
+CUST-0797,Uche Adeleke,Male,25-34,Lagos,Tier 2,2022-12-22,Small Business,Active
+CUST-0798,Sani Olawale,Male,35-44,Lagos,Tier 1,2025-04-01,Individual,Active
+CUST-0799,Hauwa Ibrahim,Female,25-34,Lagos,Tier 2,2022-12-03,Individual,Active
+CUST-0800,Musa Ibrahim,Male,45-54,Lagos,Tier 3,07/01/2021,Small Business,active
+CUST-0801,Temitope Chukwu,Female,35-44,Lagos,Tier 2,2024-03-24,Individual,closed
+CUST-0802,Segun Adeleke,Male,18-24,Lagos,Tier 2,2021-11-03,Individual,Active
+CUST-0803,Segun Mohammed,Male,45-54,Enugu,Tier 1,2022-11-16,Individual,Active
+CUST-0804,Titilayo Eze,Female,18-24,Kaduna,Tier 2,2025-06-29,Individual,active
+CUST-0805,Temitope Lawal,Female,35-44,Ondo,Tier 1,2023-09-13,Small Business,Active
+CUST-0806,Olumide Ajayi,male,25-34,Enugu,Tier 1,2024-08-03,Individual,restricted
+CUST-0807,Hauwa Olawale,Female,45-54,Lagos,Tier 2,29-Apr-2021,Individual,Active
+CUST-0808,Hauwa Nnamdi,Female,25-34,Kano,Tier 2,2025-11-20,Individual,Restricted
+CUST-0809,Olumide Okafor,Male,55+,Lagos,Tier 1,2022-03-16,Individual,Active
+CUST-0810,Funke Yakubu,Female,35-44,Lagos,Tier 1,2024-01-06,Individual,Active
+CUST-0811,Gbenga Lawal,Male,25-34,Lagos,Tier 2,2021-01-04,Individual,Active
+CUST-0812,Folake Adeyemi,Female,35-44,Lagos,Tier 3,2021-09-19,Individual,Active
+CUST-0813,Zainab Afolabi,Female,25-34,Oyo,Tier 3,2024-04-04,Individual,Active
+CUST-0814,Titilayo Afolabi,Female,25-34,Enugu,Tier 3,2021-04-22,Individual,RESTRICTED
+CUST-0815,Blessing Obi,Female,45-54,Rivers,Tier 2,2024-11-15,Individual,Active
+CUST-0816,Ifeanyi Nnamdi,Male,25-34,Oyo,Tier 2,04-Jul-2021,Individual,Active
+CUST-0817,Amina Yakubu,Female,25-34,Lagos,Tier 2,27-Mar-2023,Small Business,Active
+CUST-0818,Ibrahim Chukwu,Male,25-34,Enugu,Tier 3,2023-04-16,Individual,Active
+CUST-0819,Oluwaseun Lawal,Female,25-34,Lagos,Tier 2,2022-02-09,Individual,Active
+CUST-0820,Ibrahim Adeleke,Male,25-34,Kano,Tier 1,2021-07-23,Individual,active
+CUST-0821,Bola Umeh,Male,18-24,Delta,Tier 3,09/09/2022,Corporate,Active
+CUST-0822,Nkechi Obi,Female,25-34,Lagos,Tier 3,2022-09-30,Individual,Active
+CUST-0823,Halima Afolabi,female,55+,Kano,Tier 2,2025-09-26,Individual,Active
+CUST-0824,Temitope Okonkwo,Female,55+,Kano,Tier 2,2024-07-15,Individual,Active
+CUST-0825,Amaka Adeyemi,Female,18-24,Lagos,Tier 1,2024-11-01,Individual,Active
+CUST-0826,Yetunde Salami,Female,18-24,Enugu,Tier 2,2021-05-31,Individual,Active
+CUST-0827,Amaka Ajayi,Female,35-44,FCT,Tier 2,2023-06-02,Small Business,Active
+CUST-0828,Nkechi Okonkwo,Female,25-34,Delta,Tier 2,2024-03-09,Individual,Active
+CUST-0829,Blessing Chukwu,Female,25-34,Lagos,Tier 2,2025-10-30,Small Business,Active
+CUST-0830,Musa Eze,Male,55+,lagos,Tier 2,2023-04-12,Small Business,Active
+CUST-0831,Oluwaseun Nnamdi,Female,25-34,F.C.T.,Tier 3,2022-02-18,Individual,Active
+CUST-0832,Tunde Chukwu,Male,25-34,Lagos,Tier 1,2021-10-13,Corporate,Active
+CUST-0833,Uche Nnamdi,Male,25-34,Delta ,Tier 1,2022-05-27,Individual,Active
+CUST-0834,Bola Ajayi,Male,18-24,Lagos,Tier 1,2021-03-25,Individual,Active
+CUST-0835,Ifeoma Chukwu,Female,25-34,Kaduna,Tier 1,2021-04-23,Individual,Active
+CUST-0836,Folake Ibrahim,Female,55+,Ondo,Tier 1,2023-12-01,Individual,Active
+CUST-0837,Tunde Okonkwo,Male,25-34,Lagos,Tier 2,2022-10-11,Individual,Active
+CUST-0838,Chukwudi Eze,Male,45-54,Kano,Tier 2,17/10/2023,Individual,Active
+CUST-0839,Segun Nwosu,Male,25-34,Lagos State,Tier 1,2022-03-24,Individual,Active
+CUST-0840,Ifeoma Obi,female,55+,Lagos,Tier 2,2024-12-23,Individual,Active
+CUST-0841,Femi Adeyemi,Male,25-34,Ogun,Tier 1,2025-05-04,Individual,Active
+CUST-0842,Halima Mohammed,Female,25-34,Enugu,Tier 2,2022-03-05,Individual,Active
+CUST-0843,Bola Okonkwo,Male,25-34,FCT,Tier 1,2022-02-25,Small Business,Restricted
+CUST-0844,Bola Adeyemi,Male,18-24,FCT,Tier 1,2022-08-29,Individual,ACTIVE
+CUST-0845,Halima Okafor,Female,25-34,anambra,Tier 3,2022-10-18,Individual,Active
+CUST-0846,Halima Bello,Female,25-34,Kaduna,Tier 1,2023-03-29,Individual,Active
+CUST-0847,Folake Ogunleye,Female,25-34,Kaduna,Tier 1,2025-07-04,Individual,Active
+CUST-0848,Ifeanyi Mohammed,Male,45-54,Lagos,Tier 2,2022-06-03,Individual,Active
+CUST-0849,Folake Ogunleye,Female,18-24,Delta,Tier 1,2023-10-04,Individual,Active
+CUST-0850,Bola Olawale,Male,25-34,Rivers,Tier 1,2024-06-24,Individual,ACTIVE
+CUST-0851,Amina Lawal,F,25-34,Lagos,Tier 3,2023-09-09,Individual,Active
+CUST-0852,Segun Mohammed,Male,25-34,Anambra,Tier 3,2021-11-06,Individual,Dormant
+CUST-0853,Amaka Obi,Female,35-44,Kano,Tier 3,2025-02-24,Individual,Active
+CUST-0854,Chinedu Ogunleye,Male,25-34,Anambra,Tier 2,2022-07-03,Individual,Active
+CUST-0855,Chiamaka Okonkwo,Female,18-24,OYO,Tier 1,2025-05-03,Individual,Active
+CUST-0856,Hauwa Obi,Female,35-44,Lagos,Tier 2,2022-01-23,Individual,Active
+CUST-0856,Hauwa Obi,Female,35-44,Lagos,Tier 2,2022-01-23,Individual,Active
+CUST-0857,Amina Okoro,Female,35-44,Lagos,Tier 1,2021-04-25,Individual,Active
+CUST-0858,Chiamaka Nnamdi,Female,35-44,Plateau,Tier 1,2023-02-06,Individual,Active
+CUST-0859,Emeka Okonkwo,Male,45-54,Oyo,Tier 2,2024-04-21,Individual,Active
+CUST-0860,Kelechi Danjuma,Male,25-34,Lagos,Tier 1,2021-08-24,Individual,Active
+CUST-0861,Olumide Chukwu,Male,55+,Rivers,Tier 3,2021-02-05,Individual,Active
+CUST-0862,Temitope Okonkwo,Female,55+,Kwara,Tier 2,2021-09-30,Individual,Active
+CUST-0863,Blessing Salami,Female,18-24,LAGOS,Tier 2,2024-01-03,Individual,Active
+CUST-0864,Segun Musa,Male,25-34,Oyo,Tier 2,2023-01-17,Small Business,Active
+CUST-0865,Uche Adeyemi,Male,25-34,FCT,Tier 2,2021-09-14,Small Business,Active
+CUST-0866,Uche Balogun,Male,55+,Ogun,Tier 1,2023-01-12,Individual,Active
+CUST-0867,Amaka Okafor,Female,45-54,Lagos,Tier 2,2021-08-08,Individual,Active
+CUST-0868,Folake Adeyemi,Female,25-34,Kaduna,Tier 1,2023-08-01,Individual,Active
+CUST-0869,Olumide Afolabi,Male,25-34,Rivers,Tier 1,2023-04-12,Individual,Active
+CUST-0870,Temitope Salami,Female,35-44,Kano,Tier 1,14/08/2021,Individual,Active
+CUST-0871,Sani Chukwu,Male,25-34,Lagos,Tier 2,2023-08-12,Individual,Active
+CUST-0872,Adebayo Umeh,Male,,Lagos,Tier 1,2024-09-14,Individual,Active
+CUST-0873,Oluwaseun Eze,Female,25-34,Kaduna,Tier 1,2022-10-17,Small Business,Active
+CUST-0874,Bukola Nnamdi,Female,25-34,Delta,Tier 3,2023-11-16,Individual,Dormant
+CUST-0875,Nkechi Mohammed,Female,25-34,Edo,Tier 2,2024-03-12,Individual,Active
+CUST-0876,Blessing Obi,Female,18-24,Ogun,Tier 1,2024-12-18,Individual,Active
+CUST-0877,Uche Okonkwo,Male,35-44,Ogun,Tier 1,2021-05-17,Small Business,Active
+CUST-0878,Uche Adeyemi,Male,55+,Kano,Tier 3,2024-10-31,Individual,ACTIVE
+CUST-0879,Emeka Ogunleye,Male,25-34,Lagos,Tier 2,2021-02-12,Individual,Active
+CUST-0880,Bukola Abubakar,Female,35-44,Lagos,Tier 1,2023-03-30,Individual,Active
+CUST-0881,Musa Ogunleye,Male,,Kaduna ,Tier 2,2023-12-07,Individual,ACTIVE
+CUST-0882,Aisha Okafor,Female,25-34,LAGOS,Tier 2,25-Jun-2023,Individual,Active
+CUST-0883,Obinna Adeleke,Male,25-34,Anambra ,Tier 2,09-Jul-2023,Individual,Active
+CUST-0884,Segun Adeyemi,M,45-54,Oyo,Tier 3,2023-05-30,Individual,Active
+CUST-0885,Olumide Olawale,Male,25-34,Kano,Tier 1,2024-12-08,Individual,Active
+CUST-0886,Titilayo Lawal,Female,18-24,Kano,Tier 3,2025-01-05,Corporate,Active
+CUST-0886,Titilayo Lawal,Female,18-24,Kano,Tier 3,2025-01-05,Corporate,Active
+CUST-0887,Adebayo Ajayi,Male,25-34,Rivers,Tier 1,2025-07-16,Corporate,Active
+CUST-0888,Halima Eze,F,35-44,Kano,Tier 3,2022-04-22,Individual,Active
+CUST-0889,Ibrahim Okafor,Male,25-34,FCT,Tier 2,2025-04-29,Corporate,Active
+CUST-0890,Oluwaseun Balogun,F,55+,Lagos,Tier 2,2021-01-16,Individual,Active
+CUST-0891,Fatima Musa,Female,NULL,FCT,Tier 1,2023-03-24,Small Business,ACTIVE
+CUST-0892,Ifeanyi Ajayi,Male,25-34,Kaduna,,2023-02-03,Individual,Active
+CUST-0893,Nkechi Mohammed,Female,35-44,Lagos,Tier 2,2022-01-26,Individual,Active
+CUST-0894,Amaka Nnamdi,Female,18-24,Lagos,Tier 2,2022-07-28,Individual,Active
+CUST-0895,Fatima Bello,Female,35-44,Lagos ,Tier 3,2022-06-18,Individual,Active
+CUST-0896,Fatima Okafor,Female,25-34,Lagos,Tier 1,2021-05-10,Individual,Dormant
+CUST-0897,Segun Mohammed,Male,18-24,Oyo,Tier 2,2023-06-11,Individual,Active
+CUST-0898,Aisha Nwosu,Female,18-24,Kano,Tier 1,2023-12-27,Individual,active
+CUST-0899,Ibrahim Lawal,Male,35-44,Osun,Tier 2,2024-12-22,Individual,Active
+CUST-0900,Damilola Lawal,Male,25-34,Anambra,Tier 1,2022-12-29,Individual,Active
+CUST-0901,Nkechi Chukwu,Female,55+,Enugu,Tier 2,2023-09-17,Individual,Active
+CUST-0902,Emeka Lawal,Male,35-44,FCT,Tier 1,2022-10-23,Individual,Active
+CUST-0903,Zainab Adeyemi,Female,35-44,Lagos,Tier 1,2024-07-05,Individual,Dormant
+CUST-0904,Titilayo Okonkwo,Female,45-54,Edo,Tier 2,17-Mar-2023,Individual,Active
+CUST-0905,Amina Ajayi,Female,35-44,kano,Tier 2,2024-02-02,Individual,Active
+CUST-0906,Olumide Adeleke,Male,25-34,Oyo,Tier 1,2022-12-03,Corporate,Active
+CUST-0907,Chukwudi Salami,Male,35-44,Rivers,Tier 1,2024-03-26,Individual,Active
+CUST-0908,Ngozi Abubakar,female,25-34,Kano,Tier 1,2023-05-20,Individual,Dormant
+CUST-0909,Obinna Okoro,Male,35-44,Delta,Tier 2,2025-06-24,Individual,Active
+CUST-0910,Bola Musa,male,35-44,Oyo,Tier 1,2024-01-18,Small Business,Active
+CUST-0911,Sani Olawale,Male,25-34,Lagos,Tier 1,2022-05-11,Individual,Dormant
+CUST-0912,Segun Nnamdi,Male,35-44,Lagos,Tier 1,2021-04-19,Individual,Dormant
+CUST-0913,Olumide Chukwu,Male,25-34,FCT,Tier 1,2022-04-12,Individual,Active
+CUST-0914,Amaka Ogunleye,Female,45-54,Ondo,Tier 1,2021-05-21,Individual,Active
+CUST-0915,Amaka Salami,F,35-44,FCT,Tier 1,2023-09-04,Individual,Active
+CUST-0916,Femi Nnamdi,Male,,Kano,Tier 2,2023-03-03,Individual,Active
+CUST-0917,Funke Okonkwo,Female,35-44,Delta,Tier 3,26-Jan-2021,Individual,Active
+CUST-0918,Sani Obi,Male,35-44,FCT,Tier 1,2022-04-29,Individual,Active
+CUST-0919,Amaka Nnamdi,Female,35-44,Enugu,Tier 1,15-May-2023,Individual,active
+CUST-0920,Damilola Ogunleye,Male,25-34,Delta,Tier 1,2021-11-04,Corporate,Active
+CUST-0921,Olumide Abubakar,Male,25-34,Ogun,Tier 2,08-Jun-2022,Individual,Active
+CUST-0922,Bukola Adeyemi,Female,25-34,Lagos,Tier 2,2022-09-13,Individual,Active
+CUST-0923,Sani Ibrahim,Male,,Rivers,Tier 2,2023-05-11,Individual,Active
+CUST-0924,Ifeoma Ajayi,Female,18-24,Kaduna,Tier 2,2025-02-17,Individual,Active
+CUST-0925,Segun Lawal,Male,,Enugu State,Tier 2,2023-11-04,Individual,Active
+CUST-0926,Uche Yakubu,Male,25-34,Lagos,Tier 2,2021-03-30,Individual,Active
+CUST-0927,Segun Lawal,Male,35-44,Lagos,Tier 3,2025-04-11,Small Business,Active
+CUST-0928,Yusuf Musa,Male,18-24,Lagos,Tier 3,2021-03-18,Individual,Active
+CUST-0929,Bola Mohammed,Male,45-54,Oyo,Tier 2,07/03/2021,Individual,Active
+CUST-0930,Yusuf Lawal,Male,35-44,Lagos,Tier 2,2023-08-19,Individual,Active
+CUST-0931,Aisha Abubakar,Female,35-44,Lagos,Tier 1,2025-03-27,Individual,Active
+CUST-0932,Amaka Adeleke,Female,25-34,Kano,Tier 3,2021-05-21,Individual,Active
+CUST-0933,Halima Abubakar,Female,35-44,Lagos,Tier 2,2025-08-04,Individual,Active
+CUST-0934,Titilayo Mohammed,Female,25-34,Kano,Tier 2,2021-01-23,Individual,Active
+CUST-0935,Chiamaka Nnamdi,Female,35-44,Lagos,Tier 1,11-Nov-2021,Individual,Active
+CUST-0936,Emeka Okoro,Male,18-24,Rivers,Tier 1,20-Aug-2023,Individual,Active
+CUST-0937,Ngozi Abubakar,Female,18-24,Enugu,Tier 1,2023-11-27,Individual,Closed
+CUST-0938,Chiamaka Olawale,Female,35-44,Lagos,Tier 3,2021-06-03,Individual,Active
+CUST-0939,Aisha Salami,Female,25-34,Lagos,Tier 2,2022-05-16,Individual,Active
+CUST-0940,Folake Bello,Female,25-34,Abuja,Tier 2,2022-08-09,Small Business,Active
+CUST-0941,Fatima Ibrahim,Female,55+,Lagos,Tier 1,2024-05-08,Individual,Active
+CUST-0942,Ibrahim Mohammed,M,18-24,Delta,Tier 2,16/04/2021,Individual,Active
+CUST-0943,Damilola Bello,Male,35-44,Anambra,Tier 2,2023-12-28,Individual,Active
+CUST-0944,Uche Bello,male,18-24,Anambra,,2021-07-05,Small Business,Active
+CUST-0945,Chioma Salami,Female,35-44,Abia,Tier 1,2023-02-24,Corporate,Active
+CUST-0946,Aisha Okafor,F,35-44,Ondo ,Tier 2,10/03/2021,Individual,Active
+CUST-0947,Chiamaka Nwosu,Female,25-34,Plateau,Tier 2,2023-07-05,Individual,Active
+CUST-0948,Aisha Salami,Female,25-34,Anambra,Tier 2,2021-02-21,Individual,active
+CUST-0949,Gbenga Eze,Male,35-44,FCT,Tier 2,01/05/2021,Individual,Active
+CUST-0950,Tunde Adeyemi,Male,55+,Rivers,Tier 2,2022-01-08,Individual,Active
+CUST-0951,Ifeanyi Lawal,Male,25-34,Lagos,Tier 3,2023-06-09,Individual,DORMANT
+CUST-0952,Musa Eze,Male,45-54,FCT,Tier 2,2023-02-04,Individual,Active
+CUST-0953,Titilayo Ibrahim,Female,25-34,Lagos,Tier 2,2025-09-10,Individual,Active
+CUST-0954,Bola Adeyemi,Male,25-34,F.C.T.,Tier 1,2024-07-19,Individual,Active
+CUST-0955,Musa Eze,Male,25-34,Rivers,Tier 2,2021-05-01,Individual,Active
+CUST-0956,Ifeoma Okoro,Female,35-44,Lagos,Tier 3,2021-10-27,Individual,Active
+CUST-0957,Folake Ibrahim,Female,25-34,Lagos,Tier 1,13/09/2023,Individual,Active
+CUST-0958,Ngozi Okoro,Female,25-34,Lagos,,2023-12-18,Corporate,Active
+CUST-0959,Bukola Nnamdi,Female,35-44,Lagos,Tier 2,22-Jan-2021,Small Business,Active
+CUST-0960,Bukola Musa,F,35-44,Anambra,Tier 1,2025-01-25,Small Business,Active
+CUST-0961,Nkechi Okonkwo,Female,35-44,Lagos,Tier 1,2024-02-27,Individual,Active
+CUST-0962,Zainab Salami,Female,35-44,FCT,Tier 3,2023-09-02,Individual,Active
+CUST-0963,Amina Nwosu,Female,25-34,Ogun,Tier 1,12/10/2023,Individual,Active
+CUST-0964,Funke Danjuma,Female,25-34,Ogun,Tier 2,2024-10-16,Individual,Active
+CUST-0965,Femi Ibrahim,Male,25-34,Lagos,Tier 2,2021-02-12,Corporate,Active
+CUST-0966,Gbenga Yakubu,Male,25-34,Enugu,Tier 2,2024-05-18,Individual,Active
+CUST-0967,Adebayo Yakubu,Male,35-44,Anambra State,Tier 2,2024-12-09,Individual,Active
+CUST-0968,Tunde Umeh,Male,25-34,Kaduna ,Tier 2,2023-05-13,Individual,Active
+CUST-0969,Folake Chukwu,Female,25-34,Osun ,Tier 1,2021-06-16,Individual,Active
+CUST-0970,Funke Umeh,Female,35-44,FCT,Tier 1,2024-02-12,Individual,Active
+CUST-0971,Damilola Chukwu,M,25-34,Delta,Tier 2,2023-06-15,Individual,Active
+CUST-0972,Funke Yakubu,Female,NULL,Kaduna,Tier 1,2023-07-06,Individual,Dormant
+CUST-0973,Ngozi Ajayi,Female,,Ondo,Tier 2,2025-02-17,Individual,ACTIVE
+CUST-0974,Amina Salami,Female,45-54,Lagos,Tier 1,2024-02-02,Individual,Active
+CUST-0975,Chiamaka Okonkwo,Female,25-34,Edo,Tier 1,2023-05-19,Individual,Active
+CUST-0976,Blessing Lawal,Female,18-24,Lagos,Tier 2,2022-07-13,Individual,Active
+CUST-0977,Titilayo Okonkwo,Female,,Ondo,Tier 3,2023-08-07,Individual,Active
+CUST-0978,Chinedu Okoro,Male,35-44,Ondo,Tier 1,2024-04-10,Individual,Restricted
+CUST-0979,Gbenga Umeh,Male,25-34,Lagos,Tier 2,2025-07-08,Individual,Active
+CUST-0980,Sani Balogun,Male,25-34,Lagos,Tier 3,2021-05-11,Individual,Active
+CUST-0981,Ngozi Chukwu,Female,N/A,FCT,Tier 2,2021-09-27,Individual,Active
+CUST-0982,Zainab Ibrahim,Female,45-54,Delta,Tier 2,2023-05-24,Small Business,Active
+CUST-0983,Chiamaka Okonkwo,Female,35-44,Lagos ,Tier 2,2021-02-28,Small Business,Active
+CUST-0984,Yusuf Nnamdi,Male,55+,Delta,Tier 1,2022-04-26,Individual,Active
+CUST-0985,Temitope Okafor,Female,45-54,Akwa Ibom,Tier 1,2021-05-20,Individual,Active
+CUST-0986,Yetunde Mohammed,Female,18-24,Lagos State,Tier 3,2025-08-15,Individual,Active
+CUST-0987,Uche Adeyemi,Male,25-34,EDO,Tier 2,2024-07-23,Individual,Active
+CUST-0988,Yetunde Mohammed,Female,35-44,Lagos,Tier 2,2021-10-31,Individual,dormant
+CUST-0989,Zainab Lawal,Female,25-34,Abia,Tier 1,2021-11-13,Small Business,Active
+CUST-0990,Ifeanyi Olawale,Male,35-44,Enugu,Tier 2,27-Dec-2021,Individual,Active
+CUST-0991,Chioma Salami,F,18-24,Lagos,Tier 2,2022-06-18,Corporate,Dormant
+CUST-0992,Gbenga Olawale,Male,25-34,Plateau,Tier 1,2024-07-08,Individual,Active
+CUST-0992,Gbenga Olawale,Male,25-34,Plateau,Tier 1,2024-07-08,Individual,Active
+CUST-0993,Bola Nnamdi,Male,35-44,Kano,Tier 3,2024-05-19,Individual,Active
+CUST-0994,Emeka Obi,Male,25-34,Ogun,,2023-07-31,Small Business,Active
+CUST-0995,Halima Eze,Female,25-34,Lagos,Tier 2,06/12/2022,Individual,Active
+CUST-0996,Ifeanyi Chukwu,Male,55+,Delta,Tier 3,2024-04-16,Individual,Active
+CUST-0997,Ibrahim Umeh,male,35-44,Edo,Tier 2,2022-09-20,Individual,Active
+CUST-0998,Ifeoma Adeyemi,Female,55+,Kaduna State,Tier 2,2025-07-17,Small Business,Active
+CUST-0999,Temitope Danjuma,Female,25-34,Rivers,Tier 1,2022-01-14,Individual,Active
+CUST-1000,Tunde Adeyemi,Male,35-44,Lagos,Tier 3,2025-06-18,Small Business,Active
+CUST-1001,Oluwaseun Okoro,Female,25-34,FCT,Tier 2,2023-09-30,Individual,Active
+CUST-1002,Uche Musa,Male,18-24,Lagos,Tier 3,2022-09-16,Individual,Active
+CUST-1003,Damilola Musa,Male,35-44,rivers,Tier 1,2025-10-16,Individual,Active
+CUST-1004,Ngozi Okoro,Female,45-54,Edo ,Tier 1,2023-09-03,Individual,Active
+CUST-1005,Aisha Adeyemi,Female,25-34,Edo State,Tier 1,2021-07-07,Individual,Dormant
+CUST-1006,Folake Mohammed,Female,25-34,Rivers,Tier 1,2022-12-18,Individual,Active
+CUST-1007,Titilayo Okafor,Female,35-44,Lagos,Tier 2,2024-12-01,Corporate,Active
+CUST-1008,Bukola Okonkwo,Female,35-44,Abia,Tier 2,2025-05-25,Individual,Active
+CUST-1009,Bukola Okonkwo,Female,25-34,Oyo,Tier 2,2023-04-17,Corporate,ACTIVE
+CUST-1010,Emeka Ogunleye,Male,25-34,Lagos,Tier 3,2023-04-20,Individual,Active
+CUST-1011,Zainab Ogunleye,Female,18-24,Lagos,Tier 3,2022-12-27,Individual,Active
+CUST-1012,Bola Afolabi,Male,25-34,Enugu,,2022-01-09,Individual,Active
+CUST-1013,Obinna Yakubu,Male,25-34,LAGOS,Tier 1,2022-04-25,Individual,Active
+CUST-1014,Titilayo Salami,Female,35-44,Kano,Tier 1,09-Feb-2024,Individual,Active
+CUST-1015,Zainab Mohammed,Female,18-24,Delta,Tier 2,2023-11-12,Individual,Active
+CUST-1016,Damilola Bello,male,25-34,anambra,Tier 3,2022-09-18,Individual,Restricted
+CUST-1017,Halima Musa,Female,25-34,Ogun,Tier 3,2022-01-13,Small Business,Active
+CUST-1018,Chiamaka Eze,Female,25-34,KANO,Tier 1,2025-05-15,Individual,Active
+CUST-1019,Fatima Mohammed,Female,25-34,Lagos,NULL,2025-06-23,Individual,Active
+CUST-1020,Adebayo Musa,Male,55+,Kano,Tier 1,2025-01-17,Corporate,Dormant
+CUST-1021,Bola Olawale,Male,25-34,Edo,Tier 1,2023-09-22,Individual,active
+CUST-1022,Amaka Afolabi,Female,45-54,Lagos State,Tier 1,2024-11-10,Individual,Active
+CUST-1023,Musa Nnamdi,Male,,Lagos,Tier 3,2024-11-07,Individual,Active
+CUST-1024,Ifeanyi Okoro,Male,18-24,Lagos,Tier 1,2024-03-11,Individual,Active
+CUST-1025,Nkechi Adeleke,Female,35-44,Anambra,Tier 1,2025-09-05,Small Business,Active
+CUST-1026,Aliyu Chukwu,Male,45-54,edo,Tier 1,2021-06-20,Individual,Active
+CUST-1027,Sani Okonkwo,Male,25-34,Kwara,Tier 2,2025-07-11,Individual,Restricted
+CUST-1028,Kelechi Balogun,Male,35-44,FCT,Tier 2,2023-01-01,Individual,Active
+CUST-1029,Halima Okoro,Female,25-34,FCT,Tier 1,2025-09-26,Individual,Active
+CUST-1030,Segun Chukwu,Male,25-34,KANO,Tier 1,2025-03-30,Individual,Active
+CUST-1031,Folake Salami,Female,35-44,Oyo,Tier 2,2023-07-04,Individual,Active
+CUST-1032,Kelechi Okoro,Male,18-24,Abuja,Tier 1,2022-09-08,Small Business,Active
+CUST-1033,Sani Musa,Male,35-44,Ogun,Tier 1,2025-03-08,Individual,ACTIVE
+CUST-1034,Temitope Bello,Female,35-44,Rivers,Tier 1,14-Mar-2024,Individual,Active
+CUST-1035,Amaka Afolabi,Female,35-44,Ondo,Tier 3,2025-04-07,Individual,Active
+CUST-1036,Chioma Afolabi,female,18-24,Kaduna,Tier 3,2021-06-13,Individual,Dormant
+CUST-1037,Segun Nnamdi,Male,25-34,Abia,Tier 2,2025-07-13,Individual,Active
+CUST-1038,Hauwa Yakubu,Female,35-44,Delta,Tier 3,2023-02-11,Individual,Active
+CUST-1039,Damilola Abubakar,Male,25-34,Osun,Tier 2,18-Aug-2024,Individual,active
+CUST-1040,Kelechi Umeh,Male,25-34,Enugu,Tier 3,2025-05-06,Individual,Active
+CUST-1041,Aliyu Bello,Male,45-54,Kwara,Tier 2,2024-09-27,Individual,Active
+CUST-1042,Chinedu Umeh,Male,35-44,LAGOS,Tier 2,2023-11-02,Individual,Active
+CUST-1043,Obinna Chukwu,Male,18-24,Lagos,Tier 2,2024-09-23,Individual,Dormant
+CUST-1044,Uche Olawale,Male,25-34,Lagos,Tier 3,2021-05-30,Individual,Active
+CUST-1044,Uche Olawale,Male,25-34,Lagos,Tier 3,2021-05-30,Individual,Active
+CUST-1045,Aliyu Nnamdi,Male,55+,Ogun,Tier 1,2022-01-02,Individual,Active
+CUST-1046,Bola Okoro,Male,25-34,Lagos,Tier 2,2022-03-28,Individual,Active
+CUST-1047,Musa Obi,Male,18-24,Delta,Tier 1,2022-09-05,Individual,Restricted
+CUST-1048,Olumide Okonkwo,Male,25-34,Anambra ,Tier 2,2025-03-20,Individual,Dormant
+CUST-1049,Amaka Yakubu,Female,25-34,Oyo,Tier 3,2022-08-15,Individual,Active
+CUST-1050,Bukola Salami,Female,35-44,Lagos,Tier 1,2024-01-27,Small Business,Dormant
+CUST-1051,Uche Nwosu,M,35-44,Lagos ,Tier 1,31-Jul-2021,Individual,Active
+CUST-1052,Olumide Umeh,M,18-24,Edo,,2023-09-12,Individual,Active
+CUST-1053,Chiamaka Umeh,Female,18-24,Oyo,Tier 1,2023-05-03,Small Business,Restricted
+CUST-1054,Yusuf Balogun,Male,25-34,Lagos,Tier 2,2025-10-15,Individual,Active
+CUST-1055,Emeka Afolabi,Male,35-44,Lagos,Tier 1,2021-12-07,Individual,Active
+CUST-1056,Aisha Nnamdi,Female,35-44,Osun,Tier 3,2024-10-10,Individual,ACTIVE
+CUST-1057,Damilola Umeh,Male,18-24,Kwara,Tier 2,2022-02-28,Individual,active
+CUST-1058,Hauwa Abubakar,Female,35-44,Lagos,Tier 1,2025-09-17,Individual,Active
+CUST-1059,Tunde Ajayi,Male,25-34,Lagos,Tier 2,2023-06-19,Individual,Active
+CUST-1060,Damilola Okafor,M,35-44,Oyo,Tier 3,2024-07-08,Individual,Closed
+CUST-1061,Olumide Nwosu,Male,25-34,Ogun,Tier 1,2024-02-07,Individual,Active
+CUST-1062,Bola Balogun,Male,25-34,Enugu,Tier 1,14-Aug-2022,Individual,Active
+CUST-1063,Bola Adeleke,Male,35-44,Kano,Tier 2,2025-08-21,Corporate,Active
+CUST-1064,Ngozi Adeyemi,Female,35-44,Oyo,Tier 3,2025-06-30,Corporate,Active
+CUST-1065,Segun Olawale,Male,35-44,Kaduna,Tier 2,2022-12-19,Individual,Active
+CUST-1066,Tunde Ibrahim,Male,25-34,Abia,Tier 1,2023-11-14,Individual,Dormant
+CUST-1067,Fatima Umeh,Female,25-34,Kaduna,Tier 1,2022-04-12,Individual,Active
+CUST-1068,Uche Eze,Male,18-24,Osun,Tier 1,2023-11-09,Individual,Active
+CUST-1069,Nkechi Okonkwo,Female,25-34,Enugu,Tier 2,2024-10-31,Individual,Active
+CUST-1070,Aisha Obi,Female,35-44,Lagos,Tier 2,27/06/2025,Individual,ACTIVE
+CUST-1071,Titilayo Chukwu,Female,45-54,Lagos,Tier 2,2023-03-21,Individual,Active
+CUST-1072,Ifeanyi Afolabi,Male,35-44,Lagos,Tier 1,2024-05-18,Individual,active
+CUST-1073,Blessing Ajayi,Female,25-34,Lagos,Tier 2,2025-05-16,Individual,Active
+CUST-1074,Obinna Okafor,Male,25-34,Lagos,Tier 1,2021-09-29,Individual,Active
+CUST-1075,Olumide Salami,Male,45-54,Oyo,Tier 3,2024-04-29,Small Business,Active
+CUST-1076,Hauwa Ogunleye,Female,45-54,Lagos,Tier 1,2023-02-01,Individual,Active
+CUST-1077,Yetunde Bello,Female,25-34,Lagos,Tier 2,11/12/2024,Small Business,Active
+CUST-1078,Hauwa Eze,Female,25-34,Delta,Tier 1,2022-07-13,Individual,Dormant
+CUST-1079,Kelechi Mohammed,Male,35-44,Lagos,Tier 2,2025-07-27,Individual,Active
+CUST-1080,Amina Okoro,Female,,Lagos,Tier 2,2022-04-21,Individual,Active
+CUST-1081,Uche Umeh,Male,25-34,Rivers,Tier 2,2022-06-26,Individual,Restricted
+CUST-1082,Temitope Umeh,Female,55+,AKWA IBOM,Tier 1,2022-04-23,Individual,Active
+CUST-1083,Adebayo Chukwu,Male,18-24,Rivers,Tier 3,2025-08-20,Individual,Active
+CUST-1084,Hauwa Lawal,Female,25-34,Lagos,,21-Dec-2022,Corporate,Active
+CUST-1085,Segun Obi,Male,25-34,Ogun,Tier 2,2025-07-17,Individual,Active
+CUST-1086,Kelechi Nnamdi,Male,18-24,Enugu,Tier 1,2022-09-14,Individual,Active
+CUST-1087,Yusuf Salami,Male,25-34,Ondo,Tier 1,2024-05-08,Corporate,Active
+CUST-1088,Aliyu Mohammed,Male,25-34,FCT,,2022-11-01,Individual,Active
+CUST-1089,Musa Nnamdi,Male,,Anambra,Tier 1,2021-12-08,Individual,Active
+CUST-1090,Ifeoma Ibrahim,Female,45-54,Oyo,Tier 2,2023-09-03,Individual,Active
+CUST-1091,Chioma Afolabi,Female,35-44,Kwara,Tier 2,2021-10-26,Individual,Active
+CUST-1092,Olumide Chukwu,Male,25-34,Kano,Tier 1,2024-10-26,Individual,Active
+CUST-1093,Yetunde Ibrahim,Female,25-34,FCT,Tier 2,2024-07-04,Individual,Active
+CUST-1094,Sani Okoro,Male,25-34,Anambra,Tier 1,2021-11-20,Individual,Active
+CUST-1095,Chukwudi Balogun,Male,18-24,Rivers,Tier 2,2022-04-07,Individual,Active
+CUST-1096,Chioma Danjuma,Female,35-44,Lagos,Tier 2,2023-06-12,Small Business,Active
+CUST-1097,Funke Ogunleye,Female,25-34,Akwa Ibom,Tier 2,2023-10-19,Individual,Restricted
+CUST-1098,Olumide Obi,Male,25-34,Oyo,Tier 2,2021-10-23,Individual,Active
+CUST-1099,Zainab Eze,Female,45-54,Lagos,Tier 2,2024-07-20,Individual,Active
+CUST-1100,Gbenga Yakubu,Male,25-34,Akwa Ibom,Tier 1,2023-03-29,Individual,Active
+CUST-1101,Yusuf Mohammed,Male,18-24,Lagos,,2021-12-28,Individual,Active
+CUST-1102,Sani Eze,Male,35-44,Ogun,Tier 2,2021-09-06,Individual,Active
+CUST-1103,Femi Bello,Male,18-24,Lagos,Tier 2,2023-04-26,Individual,Active
+CUST-1104,Blessing Okonkwo,Female,45-54,Lagos,Tier 2,2025-10-12,Individual,Active
+CUST-1105,Fatima Ogunleye,Female,25-34,Lagos,Tier 1,2022-07-15,Small Business,Active
+CUST-1106,Zainab Yakubu,Female,25-34,Lagos,Tier 2,2021-05-03,Individual,Active
+CUST-1107,Segun Nwosu,Male,25-34,Enugu,Tier 2,2021-04-22,Individual,Active
+CUST-1108,Yusuf Chukwu,Male,35-44,Ondo,Tier 2,2021-05-21,Small Business,Active
+CUST-1109,Uche Abubakar,Male,55+,Lagos,Tier 2,2024-01-10,Individual,Active
+CUST-1110,Fatima Adeyemi,Female,55+,FCT,Tier 2,18-Nov-2023,Small Business,Active
+CUST-1111,Ifeanyi Mohammed,Male,18-24,Lagos,,2024-02-05,Small Business,Active
+CUST-1112,Gbenga Chukwu,Male,25-34,Ogun,Tier 1,2021-06-13,Individual,Active
+CUST-1113,Titilayo Salami,Female,25-34,Delta,,2022-12-24,Individual,Active
+CUST-1114,Zainab Okafor,Female,45-54,Delta,Tier 2,2025-07-08,Individual,Active
+CUST-1115,Yetunde Obi,Female,25-34,Lagos,Tier 1,26-Feb-2023,Individual,Active
+CUST-1116,Segun Nnamdi,M,35-44,Lagos,Tier 2,2024-04-26,Individual,Active
+CUST-1117,Amina Balogun,F,18-24,Enugu State,Tier 1,2021-07-08,Small Business,Active
+CUST-1118,Segun Mohammed,Male,18-24,Oyo,,2021-08-21,Individual,Restricted
+CUST-1119,Nkechi Ibrahim,Female,35-44,ogun,Tier 2,2023-01-09,Small Business,Active
+CUST-1120,Folake Yakubu,Female,25-34,FCT,Tier 3,2021-04-13,Individual,Active
+CUST-1121,Halima Eze,Female,35-44,Lagos,Tier 2,2021-11-13,Individual,Active
+CUST-1122,Segun Obi,Male,18-24,Rivers,Tier 1,2024-05-08,Individual,Active
+CUST-1123,Aliyu Okafor,Male,55+,Oyo,,2024-08-17,Small Business,Active
+CUST-1124,Hauwa Mohammed,Female,25-34,Lagos,Tier 3,2022-11-17,Individual,Active
+CUST-1124,Hauwa Mohammed,Female,25-34,Lagos,Tier 3,2022-11-17,Individual,Active
+CUST-1125,Chiamaka Umeh,Female,25-34,Lagos,Tier 2,2023-10-06,Individual,Active
+CUST-1126,Femi Ogunleye,Male,25-34,Enugu,Tier 1,2025-06-29,Individual,Active
+CUST-1127,Chinedu Mohammed,Male,18-24,Lagos,Tier 1,2022-04-16,Small Business,ACTIVE
+CUST-1128,Halima Ogunleye,Female,45-54,Delta,Tier 1,2023-09-21,Individual,Active
+CUST-1129,Temitope Musa,Female,45-54,Lagos,Tier 1,2025-11-12,Individual,Active
+CUST-1130,Temitope Bello,Female,35-44,Rivers,Tier 2,2024-12-26,Individual,Active
+CUST-1131,Bola Lawal,male,25-34,FCT,Tier 1,04/05/2021,Individual,Active
+CUST-1132,Yusuf Afolabi,Male,25-34,Lagos,Tier 1,2023-09-03,Small Business,Active
+CUST-1133,Ngozi Umeh,Female,18-24,Delta,Tier 1,2023-03-03,Individual,Active
+CUST-1134,Zainab Umeh,F,25-34,Lagos,Tier 2,2022-12-09,Individual,Active
+CUST-1135,Ngozi Mohammed,Female,18-24,Anambra,Tier 1,2023-10-14,Individual,Active
+CUST-1136,Bola Mohammed,Male,25-34,Kano,Tier 1,2022-05-16,Small Business,Active
+CUST-1137,Chioma Nnamdi,Female,25-34,Kano State,Tier 2,2025-10-20,Small Business,Active
+CUST-1138,Emeka Umeh,Male,25-34,Oyo,Tier 1,2022-05-16,Small Business,Active
+CUST-1139,Ifeanyi Balogun,Male,25-34,Oyo,Tier 2,2024-01-16,Individual,Active
+CUST-1140,Damilola Mohammed,Male,45-54,Delta,Tier 2,2021-10-09,Individual,Active
+CUST-1141,Damilola Okoro,Male,25-34,Ondo,Tier 2,2025-01-04,Individual,Active
+CUST-1142,Amaka Ibrahim,Female,18-24,Kano,Tier 2,2024-03-17,Individual,Active
+CUST-1143,Chinedu Adeleke,Male,,Lagos,Tier 3,2024-07-25,Individual,Active
+CUST-1144,Yetunde Adeleke,Female,35-44,Anambra State,Tier 3,25-Jan-2022,Individual,Active
+CUST-1145,Hauwa Adeyemi,Female,25-34,Akwa Ibom,Tier 2,14/02/2021,Individual,Active
+CUST-1146,Amina Eze,Female,25-34,Kaduna,Tier 2,2025-11-18,Individual,Active
+CUST-1147,Amina Lawal,Female,45-54,Plateau,Tier 2,2021-01-21,Individual,Active
+CUST-1148,Gbenga Abubakar,Male,25-34,Lagos,Tier 3,2022-01-18,Individual,Active
+CUST-1149,Titilayo Yakubu,Female,25-34,Osun,Tier 2,17/06/2022,Individual,Active
+CUST-1150,Hauwa Ogunleye,Female,55+,Lagos,Tier 1,2021-02-06,Individual,Active
+CUST-1151,Ifeoma Adeleke,Female,55+,Lagos,,2023-01-26,Individual,Active
+CUST-1152,Chiamaka Lawal,Female,18-24,Lagos,Tier 3,2024-11-16,Individual,Active
+CUST-1153,Oluwaseun Nnamdi,Female,35-44,Lagos,Tier 2,2021-01-13,Individual,Active
+CUST-1154,Sani Balogun,Male,18-24,Ondo,Tier 1,2023-03-16,Individual,Active
+CUST-1155,Kelechi Eze,Male,25-34,Delta,Tier 2,2023-03-29,Individual,Active
+CUST-1156,Segun Ajayi,Male,25-34,Lagos ,Tier 1,2024-08-11,Individual,Active
+CUST-1157,Ifeanyi Abubakar,Male,35-44,Edo,Tier 1,2023-04-02,Individual,Active
+CUST-1158,Yetunde Adeyemi,Female,35-44,Oyo,Tier 2,2021-07-09,Individual,Dormant
+CUST-1159,Chinedu Ogunleye,Male,45-54,Lagos,Tier 2,2021-09-28,Individual,Restricted
+CUST-1160,Titilayo Danjuma,Female,45-54,Lagos,Tier 1,2022-06-12,Individual,Active
+CUST-1161,Damilola Musa,Male,35-44,Lagos,Tier 2,2024-06-24,Individual,Active
+CUST-1162,Aliyu Mohammed,Male,25-34,KANO,Tier 2,2021-08-24,Individual,Active
+CUST-1163,Chiamaka Lawal,Female,25-34,Osun ,Tier 1,2024-10-01,Individual,Active
+CUST-1164,Obinna Eze,Male,18-24,Kaduna,Tier 1,2021-02-01,Individual,Dormant
+CUST-1165,Musa Danjuma,Male,35-44,Ogun,Tier 1,2022-08-26,Individual,Active
+CUST-1166,Sani Okafor,M,35-44,Ogun,Tier 3,2025-02-04,Individual,Active
+CUST-1167,Sani Salami,Male,35-44,Lagos,Tier 2,01-Dec-2021,Individual,Active
+CUST-1168,Aisha Nwosu,Female,18-24,Akwa Ibom State,Tier 2,2021-03-11,Individual,Active
+CUST-1169,Temitope Nwosu,Female,25-34,Lagos,Tier 1,2021-03-04,Small Business,Active
+CUST-1170,Chukwudi Musa,Male,18-24,Edo,Tier 1,2021-03-12,Small Business,Restricted
+CUST-1171,Chinedu Ogunleye,Male,25-34,Edo,Tier 1,2022-05-02,Individual,Active
+CUST-1172,Halima Ogunleye,Female,45-54,Akwa Ibom,Tier 3,2022-08-11,Individual,Active
+CUST-1173,Musa Bello,Male,35-44,FCT Abuja,Tier 2,2023-08-25,Individual,Active
+CUST-1174,Emeka Chukwu,Male,35-44,Kaduna,Tier 2,2023-06-02,Individual,Active
+CUST-1175,Funke Lawal,Female,25-34,Kano,Tier 1,23/03/2023,Individual,Active
+CUST-1176,Ifeanyi Okonkwo,Male,35-44,Ogun,Tier 3,2024-08-17,Individual,Active
+CUST-1177,Temitope Nnamdi,Female,18-24,rivers,Tier 3,2025-07-03,Small Business,Active
+CUST-1178,Aliyu Obi,Male,55+,Lagos,Tier 3,2023-01-11,Individual,Active
+CUST-1179,Temitope Mohammed,Female,18-24,Plateau,Tier 1,10/10/2024,Individual,Active
+CUST-1180,Yetunde Ibrahim,Female,45-54,Lagos,Tier 1,2022-01-16,Individual,Active
+CUST-1181,Blessing Afolabi,Female,55+,Kaduna,Tier 1,2024-09-03,Individual,Dormant
+CUST-1182,Segun Nwosu,Male,25-34,FCT,Tier 2,2021-06-29,Individual,Active
+CUST-1182,Segun Nwosu,Male,25-34,FCT,Tier 2,2021-06-29,Individual,Active
+CUST-1183,Oluwaseun Okafor,Female,35-44,FCT,Tier 2,2022-02-05,Individual,Active
+CUST-1184,Olumide Nnamdi,Male,25-34,Kano,Tier 2,2024-07-23,Individual,Active
+CUST-1185,Yusuf Bello,Male,35-44,ogun,Tier 1,2025-03-23,Small Business,Active
+CUST-1185,Yusuf Bello,Male,35-44,ogun,Tier 1,2025-03-23,Small Business,Active
+CUST-1186,Ifeoma Ibrahim,F,35-44,Kaduna,Tier 3,2022-08-17,Individual,Active
+CUST-1187,Aliyu Okonkwo,Male,25-34,Oyo,Tier 1,2022-06-02,Small Business,Active
+CUST-1187,Aliyu Okonkwo,Male,25-34,Oyo,Tier 1,2022-06-02,Small Business,Active
+CUST-1188,Zainab Eze,Female,35-44,Lagos,Tier 2,2023-11-25,Small Business,Active
+CUST-1189,Blessing Ogunleye,Female,35-44,LAGOS,Tier 1,2022-10-29,Corporate,Active
+CUST-1190,Musa Ogunleye,Male,45-54,LAGOS,Tier 1,2023-10-03,Individual,Active
+CUST-1191,Tunde Yakubu,Male,25-34,Enugu,Tier 2,2022-12-24,Individual,Active
+CUST-1192,Halima Olawale,Female,35-44,Oyo,Tier 1,2021-03-12,Individual,Active
+CUST-1193,Oluwaseun Olawale,Female,55+,Lagos,Tier 3,2024-08-18,Individual,Active
+CUST-1194,Funke Yakubu,Female,18-24,Osun,Tier 1,2021-08-25,Individual,Active
+CUST-1194,Funke Yakubu,Female,18-24,Osun,Tier 1,2021-08-25,Individual,Active
+CUST-1195,Bola Yakubu,Male,45-54,Lagos,Tier 1,2024-12-12,Individual,Active
+CUST-1196,Musa Adeyemi,Male,25-34,Akwa Ibom,Tier 3,2021-12-07,Individual,Active
+CUST-1197,Oluwaseun Salami,Female,45-54,Lagos,Tier 1,2022-03-28,Small Business,Active
+CUST-1198,Bukola Ajayi,Female,35-44,Lagos,Tier 2,10-Aug-2023,Corporate,Active
+CUST-1199,Ifeanyi Ibrahim,Male,45-54,Enugu,Tier 3,2022-05-22,Individual,Active
+CUST-1200,Femi Umeh,Male,45-54,Ogun State,Tier 3,2024-06-01,Individual,Active

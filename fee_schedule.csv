@@ -1,0 +1,16 @@
+﻿payment_method,scope,fee_rule
+Debit Card,Web / Mobile App,"1.5% of amount + NGN 100 if amount >= 2,500; capped at NGN 2,000"
+Credit Card,Web / Mobile App,"1.9% of amount + NGN 100 if amount >= 2,500; capped at NGN 2,500"
+Debit Card,POS,0.5% of amount; capped at NGN 500
+Credit Card,POS,"1.0% of amount; capped at NGN 1,000"
+Contactless Card,POS,0.6% of amount; capped at NGN 600
+Bank Transfer,All except USSD,"NGN 10 (<=5,000); NGN 25 (5,001-50,000); NGN 50 (>50,000)"
+Bank Transfer,USSD,Same tiered fee + NGN 6.98 USSD session charge
+Virtual Account,Web,"0.5% of amount + NGN 50; capped at NGN 1,000"
+Wallet,All except USSD,"Free below NGN 1,000; NGN 10 (1,000-10,000); NGN 25 (>10,000)"
+Wallet,USSD,Same tiered fee + NGN 6.98 USSD session charge
+Surcharge,Utilities & Bills; Government & Taxes,+ NGN 100 convenience fee on top of method fee
+Discount,Enterprise-tier merchants,15% discount on the total fee
+Note,Failed / Pending,No fee should be charged on failed or pending transactions
+Note,Reversed,Fee should normally be refunded when a transaction is reversed
+Note,Wallet limits by KYC,"Tier 1: 50,000; Tier 2: 200,000; Tier 3: 5,000,000 per transaction (response code 61 when exceeded)"
