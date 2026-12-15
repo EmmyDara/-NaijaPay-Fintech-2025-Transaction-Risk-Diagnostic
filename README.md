@@ -149,5 +149,6 @@ Two other things stand out. USSD is the slowest channel (mean 6,219ms), and the 
 **Measurement plan:** The baseline is the Jan–Dec 2025 actuals, with a 90-day post-intervention window for each lever. Guardrail metrics are complaint rate, false-positive rate and KYC abandonment. Operations reviews results monthly and the executive team quarterly.
 
 ---
-**Author 
-Alao Emmanuella:** 
+** Author **
+
+**Alao Emmanuella** 
